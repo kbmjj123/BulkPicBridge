@@ -1,19 +1,23 @@
 # 截图与应用市场素材
 
-`public/screenshots/` 下的 6 张图均为**真实浏览器截图**（Chromium 加载构建产物后实际交互抓取），不再是示意图。素材于 2026-12-02 更新。
+`public/screenshots/` 下共 27 张图，覆盖 9 种语言 × 3 个场景（popup / sidebar / overlay），均为**真实 Chromium 渲染的扩展界面截图**，不再是示意图。素材于 2026-12-02 更新。
+
+- `en` / `zh-CN`：由 Chromium 加载扩展后真实交互抓取（见下方步骤）。
+- `zh-TW` / `ja` / `de` / `es` / `id` / `hi` / `fr`：用同样的 Chromium 渲染真实扩展页面，文案与工具标签先固定为对应语言，再注入示例图片/工具节点后截取；悬浮菜单为真实悬停点击所得。
 
 ## 扩展内介绍页截图
 
 由 `entrypoints/options/App.vue` 按浏览器界面语言自动选择：
 
-| 文件 | 内容 | 尺寸 |
-|---|---|---|
-| `public/screenshots/popup-en.png` | 英文 Popup：已提取 9 张图片 + 常用工具 | 约 760×900 |
-| `public/screenshots/popup-zh-CN.png` | 中文 Popup，同上 | 约 760×900 |
-| `public/screenshots/sidebar-en.png` | 英文 Side Panel：3 张已选图片 + 工具 | 约 840×780 |
-| `public/screenshots/sidebar-zh-CN.png` | 中文 Side Panel，同上 | 约 840×780 |
-| `public/screenshots/overlay-en.png` | 英文悬浮按钮 + 展开菜单 | 约 1040×1040 |
-| `public/screenshots/overlay-zh-CN.png` | 中文悬浮菜单，同上 | 约 1040×1040 |
+每个语言 `lang` 都有三张：
+
+| 文件 | 内容 |
+|---|---|
+| `public/screenshots/popup-<lang>.png` | Popup：已提取 9 张图片 + 常用工具 |
+| `public/screenshots/sidebar-<lang>.png` | Side Panel：6 张已选图片 + 工具 + 发送按钮 |
+| `public/screenshots/overlay-<lang>.png` | 悬浮按钮 + 展开菜单 |
+
+`lang` 取值：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`。介绍页按 `browser.i18n.getUILanguage()` 自动选择对应版本。
 
 ## 应用市场素材
 
@@ -59,6 +63,19 @@ Chrome Web Store 最多上传 5 张截图，建议使用上述 3 张 1280×720 �
 4. 中英文分别截取：界面文案跟随 `browser.i18n.getUILanguage()`；演示机若固定为中文，可在临时副本中把 `en/messages.json` 覆盖到 `zh_CN/messages.json` 来渲染英文界面（仅用于截图，不改仓库配置）。
 
 5. 覆盖 `public/screenshots/` 同名文件后重新 `pnpm build`。
+
+### 批量生成其余七种语言（2026-12-02 做法）
+
+`zh-TW / ja / de / es / id / hi / fr` 共 21 张由自动化脚本生成，要点：
+
+1. 使用 Playwright 1.49 自带的 Chromium（本机 Chrome 稳定版会忽略 `--load-extension`；Playwright 1.65 又不支持 macOS 12）。
+2. 每种语言复制一份 `.output/chrome-mv3` 到临时目录：
+   - 把 `_locales/<lang>/messages.json` 覆盖到 `_locales/zh_CN/messages.json`（该环境 Chrome 实际取 zh_CN 词条）。
+   - 把 bundle 里 `xxx.i18n.getUILanguage()` 替换为固定语言码，让 `getToolLang()` 取到对应工具标签。
+3. 加载临时扩展后：
+   - **Overlay**：在演示页真实悬停 + 点击 ⋮，截取图片与菜单区域。
+   - **Popup / Side Panel**：作为扩展标签页打开，向真实页面注入与模板同款的图片/工具节点（Vue 的 `v-if` 节点在未提取状态下不存在），再截取页面根节点。
+4. 覆盖 `public/screenshots/` 同名文件后重新 `pnpm build`。
 
 ## 注意事项
 
