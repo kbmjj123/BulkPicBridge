@@ -1,0 +1,5 @@
+Version 1.2.0
+• Added 7 languages: Traditional Chinese, Japanese, German, Spanish, Indonesian, Hindi and French — 9 languages in total.
+• All 57 tools now show localized names in your browser language.
+• Popup, side panel, floating menu and the in-extension intro page are fully localized, with matching screenshots for every language.
+• Tool list is now bundled locally; images are still processed locally and never uploaded without your action.

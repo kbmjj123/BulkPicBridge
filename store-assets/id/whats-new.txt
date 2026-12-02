@@ -1,0 +1,5 @@
+Versi 1.2.0
+• Menambahkan 7 bahasa: Tionghoa Tradisional, Jepang, Jerman, Spanyol, Indonesia, Hindi, dan Prancis — total 9 bahasa.
+• Semua 57 alat kini menampilkan nama sesuai bahasa browser Anda.
+• Popup, panel samping, menu mengambang, dan halaman pengenalan di ekstensi sepenuhnya dilokalisasi, dengan tangkapan layar untuk setiap bahasa.
+• Daftar alat kini disimpan secara lokal; gambar tetap diproses secara lokal dan tidak pernah diunggah tanpa tindakan Anda.

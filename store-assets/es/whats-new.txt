@@ -1,0 +1,5 @@
+Versión 1.2.0
+• Se añadieron 7 idiomas: chino tradicional, japonés, alemán, español, indonesio, hindi y francés — 9 en total.
+• Las 57 herramientas muestran nombres localizados según el idioma del navegador.
+• Popup, panel lateral, menú flotante y página de información están totalmente localizados, con capturas para cada idioma.
+• La lista de herramientas está incluida localmente; las imágenes se procesan localmente y nunca se suben sin tu acción.

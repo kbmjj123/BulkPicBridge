@@ -1,0 +1,5 @@
+Version 1.2.0
+• Sieben neue Sprachen: Traditional-Chinesisch, Japanisch, Deutsch, Spanisch, Indonesisch, Hindi und Französisch – jetzt 9 Sprachen.
+• Alle 57 Werkzeuge zeigen lokalisierte Namen in Ihrer Browsersprache.
+• Popup, Seitenbereich, schwebendes Menü und Infoseite sind vollständig lokalisiert, mit passenden Screenshots für jede Sprache.
+• Die Werkzeugliste ist lokal gebündelt; Bilder werden lokal verarbeitet und ohne Ihre Zustimmung nicht hochgeladen.

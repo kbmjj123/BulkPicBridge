@@ -49,7 +49,7 @@ bulkpic-bridge/
 ├── locales/                   # en.json / zh-CN.json
 ├── assets/                    # icon.svg / main.css
 ├── public/                    # 图标、menu-config.local.json、screenshots/（中英双语真实浏览器截图）
-├── store-assets/              # 应用市场素材：中英双语 1280×720 截图 + 三类宣传图（不打包进插件）
+├── store-assets/              # 应用市场素材：中英截图/宣传图 + 9 种语言的 whats-new.txt（不打包进插件）
 └── docs/                      # 发行说明与设计文档
 ```
 

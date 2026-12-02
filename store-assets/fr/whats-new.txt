@@ -1,0 +1,5 @@
+Version 1.2.0
+• 7 nouvelles langues : chinois traditionnel, japonais, allemand, espagnol, indonésien, hindi et français — 9 au total.
+• Les 57 outils affichent des noms localisés selon la langue du navigateur.
+• Popup, panneau latéral, menu flottant et page de présentation sont entièrement localisés, avec des captures pour chaque langue.
+• La liste d'outils est intégrée localement ; les images restent traitées localement et ne sont jamais téléversées sans votre action.
