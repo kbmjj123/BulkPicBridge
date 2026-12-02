@@ -46,7 +46,7 @@ bulkpic-bridge/
 │   └── Overlaybuttonv2.ts     # 悬浮三按钮（原生 DOM + Shadow DOM）
 ├── locales/                   # en.json / zh-CN.json
 ├── assets/                    # icon.svg / main.css
-├── public/                    # 图标、menu-config.local.json、screenshots/（中英双语界面图）
+├── public/                    # 图标、menu-config.local.json、screenshots/（中英双语界面图，当前为示意图；替换为真实截图的步骤见 docs/real-screenshots.md）
 └── docs/                      # 发行说明与设计文档
 ```
 
