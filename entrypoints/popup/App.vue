@@ -18,10 +18,18 @@
           <div class="text-xs text-[#78716c] leading-tight">{{ t('popup.brandTagline') }}</div>
         </div>
       </div>
-      <a href="https://bulkpictools.com" target="_blank" 
-        class="text-xs text-[#818cf8] px-2 py-1 rounded-[6px] border border-[rgba(79,70,229,0.25)] hover:bg-[rgba(79,70,229,0.10)] transition-all">
-        {{ t('popup.openSite') }} ↗
-      </a>
+      <div class="flex items-center gap-1.5">
+        <button
+          class="text-xs text-[#a8a29e] px-2 py-1 rounded-[6px] border border-[rgba(255,255,255,0.08)] hover:text-[#f5f5f4] hover:bg-[rgba(255,255,255,0.04)] transition-all"
+          @click="openIntro"
+        >
+          {{ t('popup.intro') }}
+        </button>
+        <a href="https://bulkpictools.com" target="_blank" 
+          class="text-xs text-[#818cf8] px-2 py-1 rounded-[6px] border border-[rgba(79,70,229,0.25)] hover:bg-[rgba(79,70,229,0.10)] transition-all">
+          {{ t('popup.openSite') }} ↗
+        </a>
+      </div>
     </header>
 
     <!-- 状态指示器 -->
@@ -98,6 +106,67 @@
       </div>
     </transition>
 
+    <!-- 常用工具 -->
+    <div class="px-3 pb-2">
+      <div class="flex items-center justify-between text-xs text-[#a8a29e] pt-1 mb-2">
+        <span>{{ t('popup.favoriteTools') }}</span>
+        <button
+          class="text-xs text-[#818cf8] bg-none border-none cursor-pointer p-0"
+          @click="showToolPicker = !showToolPicker"
+        >
+          {{ showToolPicker ? t('popup.done') : t('popup.chooseTools') }}
+        </button>
+      </div>
+
+      <div v-if="favoriteTools.length > 0" class="flex flex-wrap gap-1.5">
+        <button
+          v-for="tool in favoriteTools"
+          :key="tool.slug"
+          class="px-2 py-1 rounded-[5px] text-xs bg-[rgba(79,70,229,0.12)] text-[#a5b4fc] border border-[rgba(79,70,229,0.25)] hover:bg-[rgba(79,70,229,0.22)] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+          :disabled="extractedImages.length === 0 || isSending"
+          :title="extractedImages.length === 0 ? t('popup.noImagesHint') : toolLabel(tool)"
+          @click="sendWithTool(tool.slug)"
+        >
+          {{ toolLabel(tool) }}
+        </button>
+      </div>
+      <div v-else class="text-[11px] text-[#78716c]">
+        {{ t('popup.noFavorites') }}
+      </div>
+
+      <!-- 工具选择器 -->
+      <div v-if="showToolPicker" class="mt-2 border border-[rgba(255,255,255,0.06)] rounded-[8px] bg-[#1c1917] p-2">
+        <input
+          v-model="toolSearch"
+          type="text"
+          :placeholder="t('popup.searchTools')"
+          class="w-full mb-2 px-2 py-1.5 rounded-[5px] bg-[#0f0e0c] border border-[rgba(255,255,255,0.08)] text-xs text-[#f5f5f4] outline-none focus:border-[#6366f1]"
+        />
+        <div class="max-h-[260px] overflow-y-auto flex flex-col gap-0.5">
+          <button
+            v-for="tool in filteredTools"
+            :key="tool.slug"
+            class="flex items-center gap-2 w-full text-left px-2 py-1.5 rounded-[5px] text-xs hover:bg-[#292524] transition-colors"
+            @click="onToggleFavorite(tool.slug)"
+          >
+            <span
+              class="w-3.5 h-3.5 rounded-[3px] border flex-shrink-0 flex items-center justify-center text-[10px]"
+              :class="favoriteSlugs.includes(tool.slug) ? 'bg-[#4f46e5] border-[#4f46e5] text-white' : 'border-[#52525b] text-transparent'"
+            >✓</span>
+            <span class="flex-1 truncate" :class="favoriteSlugs.includes(tool.slug) ? 'text-[#f5f5f4]' : 'text-[#a8a29e]'">
+              {{ toolLabel(tool) }}
+            </span>
+          </button>
+          <div v-if="filteredTools.length === 0" class="text-[11px] text-[#78716c] py-2 text-center">
+            {{ t('popup.noToolsFound') }}
+          </div>
+        </div>
+        <div class="text-[10px] text-[#78716c] mt-2 pt-1.5 border-t border-[rgba(255,255,255,0.06)]">
+          {{ t('popup.selectedCount', [favoriteSlugs.length]) }}
+        </div>
+      </div>
+    </div>
+
     <!-- 隐私说明 -->
     <div class="flex items-center gap-1.5 px-4 py-2 text-[10px] text-[#78716c] border-t border-[rgba(255,255,255,0.06)]">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-3 h-3 flex-shrink-0 text-[#78716c]">
@@ -111,25 +180,44 @@
 				<span>{{ t('popup.privacyNote') }}</span>
 			</a>
     </div>
-  </div>
 
-    <!-- 测试：刷新远程配置 -->
-    <div class="flex items-center gap-1.5 px-4 py-1.5 bg-[#1c1917] border-t border-[rgba(255,255,255,0.06)]" v-if="showDevTools">
-      <button
-        class="text-[10px] text-[#78716c] hover:text-[#818cf8] transition-colors bg-none border-none cursor-pointer px-0 py-0"
-        :disabled="refreshLoading"
-        @click="refreshRemoteConfig"
-      >
-        {{ refreshLoading ? '刷新中...' : '🔄 刷新配置' }}
-      </button>
-      <span v-if="refreshDone" class="text-[10px] text-green-500">✔</span>
+    <!-- 支持/赞赏 -->
+    <div class="px-4 pb-2.5 text-center">
+      <a :href="KO_FI_URL" target="_blank" rel="noopener" @click="onKofi"
+        class="text-[11px] text-[#d97757] hover:underline">
+        ☕ {{ t('popup.support') }}
+      </a>
     </div>
+
+    <!-- 中文用户：微信 / 支付宝二维码 -->
+    <div v-if="showQrModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/60" @click.self="closeQr">
+      <div class="relative w-[320px] max-w-[calc(100vw-32px)] rounded-[16px] bg-[#1e293b] text-[#e2e8f0] p-5 shadow-2xl text-center">
+        <button type="button" aria-label="关闭" @click="closeQr"
+          class="absolute top-2 right-2 text-[#94a3b8] text-xl leading-none px-1.5 py-0.5 rounded-md hover:bg-white/10 hover:text-[#cbd5e1]">×</button>
+        <p class="text-sm font-bold">{{ t('popup.qrTitle') }}</p>
+        <p class="text-[11px] text-[#94a3b8] mt-1 mb-4">{{ t('popup.qrSub') }}</p>
+        <div class="flex gap-4 justify-center">
+          <div v-if="wechatDataUrl" class="flex flex-col items-center gap-2">
+            <img v-if="!qrErrorW" :src="wechatDataUrl" :alt="t('popup.wechat')" @error="qrErrorW = true"
+              class="w-[132px] h-[132px] rounded-[10px] border border-[#334155] bg-white object-contain" />
+            <span class="text-xs font-semibold">{{ t('popup.wechat') }}</span>
+          </div>
+          <div v-if="alipayDataUrl" class="flex flex-col items-center gap-2">
+            <img v-if="!qrErrorA" :src="alipayDataUrl" :alt="t('popup.alipay')" @error="qrErrorA = true"
+              class="w-[132px] h-[132px] rounded-[10px] border border-[#334155] bg-white object-contain" />
+            <span class="text-xs font-semibold">{{ t('popup.alipay') }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from 'vue';
+import { ref, computed, onMounted } from 'vue';
 import { i18n } from '#i18n';
-import { refreshConfig } from '@/utils/remoteConfigService';
+import wechatDataUrl from '../../public/qr/wechat-pay.png?inline';
+import alipayDataUrl from '../../public/qr/alipay.png?inline';
 const logger = createLogger('App')
 const { t } = i18n;
 
@@ -151,12 +239,51 @@ interface ExtractedImage {
 const extractedImages = ref<ExtractedImage[]>([]);
 const selectedImages = ref(new Set<number>());
 
-const showDevTools = ref(true);  // 测试阶段保持可见
-const refreshLoading = ref(false);
-const refreshDone = ref(false);
+// ── 常用工具 ──────────────────────────────────────────────
+const allTools = ref<ToolConfig[]>([]);
+const favoriteSlugs = ref<string[]>([]);
+const showToolPicker = ref(false);
+const toolSearch = ref('');
+const toolLang = (navigator.language || 'en').split('-')[0];
+
+const favoriteTools = computed(() =>
+  allTools.value.filter(tool => favoriteSlugs.value.includes(tool.slug))
+);
+
+const filteredTools = computed(() => {
+  const q = toolSearch.value.trim().toLowerCase();
+  if (!q) return allTools.value;
+  return allTools.value.filter(tool =>
+    tool.slug.includes(q) ||
+    (tool.label.zh ?? '').includes(q) ||
+    (tool.label.en ?? '').includes(q)
+  );
+});
+
+function toolLabel(tool: ToolConfig): string {
+  return getToolLabel(tool, toolLang);
+}
+
+async function onToggleFavorite(slug: string) {
+  favoriteSlugs.value = await toggleFavoriteSlug(slug);
+}
+
+/** 用指定工具发送当前图片（优先选中的图片） */
+function sendWithTool(slug: string) {
+  const urls = selectedImages.value.size > 0
+    ? Array.from(selectedImages.value).map(i => extractedImages.value[i].url)
+    : extractedImages.value.map(img => img.url);
+  sendImages(urls, slug);
+}
 
 // ── 初始化 ────────────────────────────────────────────────
 onMounted(async () => {
+  const config = await getConfig();
+  allTools.value = config.tools
+    .filter(tool => tool.enabled !== false)
+    .sort((a, b) => a.order - b.order);
+  favoriteSlugs.value = await getFavoriteSlugs();
+
   // 获取当前 Tab 信息
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   if (tab?.url) {
@@ -174,7 +301,29 @@ onMounted(async () => {
   }
 });
 
+// ── 支持/赞赏 ────────────────────────────────────────────
+const KO_FI_URL = 'https://ko-fi.com/kbmjj123';
+const showQr = (browser.i18n.getUILanguage() || 'en').split('-')[0] === 'zh';
+const showQrModal = ref(false);
+const qrErrorW = ref(false);
+const qrErrorA = ref(false);
+
+function onKofi(e: Event) {
+  if (showQr) {
+    e.preventDefault();
+    showQrModal.value = true;
+  }
+}
+
+function closeQr() {
+  showQrModal.value = false;
+}
+
 // ── 操作函数 ──────────────────────────────────────────────
+
+function openIntro() {
+  chrome.runtime.openOptionsPage();
+}
 
 /**
  * 提取当前页面所有图片
@@ -237,7 +386,7 @@ function sendSelectedImages() {
   sendImages(urls);
 }
 
-async function sendImages(urls: string[]) {
+async function sendImages(urls: string[], preset?: string) {
   if (urls.length === 0 || isSending.value) return;
   isSending.value = true;
   try {
@@ -245,29 +394,12 @@ async function sendImages(urls: string[]) {
     await browser.runtime.sendMessage({
       type: 'OPEN_BULK_IMPORT',
       urls,
+      preset,
     });
     window.close();
   } catch (err) {
     logger.error('[Popup] 发送失败:', err);
     isSending.value = false;
-  }
-}
-
-/**
- * 测试用：手动刷新远程配置
- */
-async function refreshRemoteConfig() {
-  refreshLoading.value = true;
-  refreshDone.value = false;
-  try {
-    await refreshConfig();
-
-    refreshDone.value = true;
-    setTimeout(() => { refreshDone.value = false; }, 2000);
-  } catch (err) {
-    logger.error('[Popup] 刷新配置失败:', err);
-  } finally {
-    refreshLoading.value = false;
   }
 }
 </script>

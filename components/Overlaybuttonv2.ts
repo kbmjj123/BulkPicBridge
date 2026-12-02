@@ -18,6 +18,10 @@ const t = (key: string): string => (browser.i18n as any).getMessage(key) || key;
 // ── 全局状态 ──────────────────────────────────────────────────
 let globalHost: HTMLElement | null = null;
 let globalShadow: ShadowRoot | null = null;
+// 当前工具配置（收藏变化后会被替换）
+let currentQuickTool: ToolConfig | null = null;
+let currentMenuTools: ToolConfig[] = [];
+let currentFavoriteCount = 0;
 let hideTimer: ReturnType<typeof setTimeout> | null = null;
 let currentTarget: HTMLElement | null = null;
 let menuVisible = false;
@@ -216,6 +220,15 @@ const STYLES = `
     margin: 3px 6px;
   }
 
+  .menu-label {
+    padding: 4px 10px 2px;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    color: #78716c;
+  }
+
+  .menu-item-fav { color: #a5b4fc; }
+
   .menu-item-all {
     color: #6366f1;
     font-weight: 500;
@@ -259,6 +272,16 @@ function getToolIcon(slug: string): string {
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;stroke:#94a3b8;fill:none;flex-shrink:0"><path d="${path}"/></svg>`;
 }
 
+/** 按 slug 去重，保留首次出现顺序（收藏项优先） */
+function dedupeTools(tools: ToolConfig[]): ToolConfig[] {
+  const seen = new Set<string>();
+  return tools.filter(tool => {
+    if (seen.has(tool.slug)) return false;
+    seen.add(tool.slug);
+    return true;
+  });
+}
+
 // ── 全局按钮管理器 ────────────────────────────────────────────
 
 export class OverlayButtonManager {
@@ -270,17 +293,31 @@ export class OverlayButtonManager {
   private scrollHandler: (() => void) | null = null;
   private quickToolConfig: ToolConfig | null = null;
   private menuToolConfigs: ToolConfig[] = [];
+  private favoriteCount = 0;
 
-  constructor(config: RemoteConfig, hostname: string) {
+  constructor(config: RemoteConfig, hostname: string, favorites: ToolConfig[] = []) {
     this.config = config;
     this.hostname = hostname;
     this.siteConfig = getSiteConfig(config, hostname);
-    this.quickToolConfig = getQuickTool(config, this.siteConfig.quickTool);
-    this.menuToolConfigs = getMenuTools(config, this.siteConfig.menuTools);
+    this.applyFavorites(favorites);
+  }
+
+  private applyFavorites(favorites: ToolConfig[]) {
+    const siteMenu = getMenuTools(this.config, this.siteConfig.menuTools);
+    this.menuToolConfigs = dedupeTools([...favorites, ...siteMenu]);
+    // 有收藏时快捷按钮直接用第一个收藏工具
+    this.quickToolConfig = favorites[0] ?? getQuickTool(this.config, this.siteConfig.quickTool);
+    this.favoriteCount = favorites.length;
+  }
+
+  /** 收藏变化后实时刷新悬浮 UI */
+  updateFavorites(favorites: ToolConfig[]) {
+    this.applyFavorites(favorites);
+    ensureGlobalHost(this.quickToolConfig, this.menuToolConfigs, this.siteConfig, this.favoriteCount);
   }
 
   init() {
-    ensureGlobalHost(this.quickToolConfig, this.menuToolConfigs, this.siteConfig);
+    ensureGlobalHost(this.quickToolConfig, this.menuToolConfigs, this.siteConfig, this.favoriteCount);
     this.scanAndBind();
 
     this.observer = new MutationObserver(() => {
@@ -353,9 +390,17 @@ export class OverlayButtonManager {
 function ensureGlobalHost(
   quickTool: ToolConfig | null,
   menuTools: ToolConfig[],
-  siteConfig: SiteConfig & { minWidth: number; minHeight: number }
+  siteConfig: SiteConfig & { minWidth: number; minHeight: number },
+  favoriteCount = 0
 ) {
-  if (globalHost) return;
+  currentQuickTool = quickTool;
+  currentMenuTools = menuTools;
+  currentFavoriteCount = favoriteCount;
+
+  if (globalHost) {
+    refreshOverlayTools();
+    return;
+  }
 
   currentPosition = siteConfig.buttonPosition ?? 'top-left';
   globalHost = document.createElement('div');
@@ -392,7 +437,7 @@ function ensureGlobalHost(
     `<span class="tooltip">${t('overlay_more_tools')}</span>`;
 
   // ── 下拉菜单 ──
-  const dropdown = buildDropdown(menuTools);
+  const dropdown = buildDropdown(menuTools, favoriteCount);
   menuBtn.appendChild(dropdown);
 
   btnGroup.appendChild(quickBtn);
@@ -416,7 +461,7 @@ function ensureGlobalHost(
     e.preventDefault();
     e.stopPropagation();
     if (!currentTarget) return;
-    await handleQuickSend(currentTarget, quickBtn, quickTool?.slug ?? 'image-compressor');
+    await handleQuickSend(currentTarget, quickBtn, currentQuickTool?.slug ?? 'image-compressor');
   });
 
   // Checkbox 点击
@@ -442,16 +487,44 @@ function ensureGlobalHost(
   document.body.appendChild(globalHost);
 }
 
+/** 收藏变化后重建下拉菜单与快捷按钮提示 */
+function refreshOverlayTools() {
+  if (!globalShadow) return;
+
+  const quickBtn = globalShadow.querySelector('.btn-quick') as HTMLElement | null;
+  const tooltip = quickBtn?.querySelector('.tooltip') as HTMLElement | null;
+  if (tooltip) {
+    const fallback: ToolConfig = {
+      slug: 'compress', label: { zh: '压缩', en: 'Compress' },
+      icon: '', enabled: true, order: 1,
+    };
+    tooltip.textContent = getToolLabel(currentQuickTool ?? fallback, LANG);
+  }
+
+  const menuBtn = globalShadow.querySelector('.btn-menu') as HTMLElement | null;
+  if (!menuBtn) return;
+  menuBtn.querySelector('.dropdown')?.remove();
+  menuBtn.appendChild(buildDropdown(currentMenuTools, currentFavoriteCount));
+  menuVisible = false;
+}
+
 /**
  * 构建工具下拉菜单
  */
-function buildDropdown(menuTools: ToolConfig[]): HTMLElement {
+function buildDropdown(menuTools: ToolConfig[], favoriteCount = 0): HTMLElement {
   const dropdown = document.createElement('div');
   dropdown.className = 'dropdown';
 
-  menuTools.forEach(tool => {
+  if (favoriteCount > 0) {
+    const label = document.createElement('div');
+    label.className = 'menu-label';
+    label.textContent = t('overlay_favorite_tools');
+    dropdown.appendChild(label);
+  }
+
+  menuTools.forEach((tool, index) => {
     const item = document.createElement('button');
-    item.className = 'menu-item';
+    item.className = index < favoriteCount ? 'menu-item menu-item-fav' : 'menu-item';
     item.innerHTML = `${getToolIcon(tool.slug)}<span>${getToolLabel(tool, LANG)}</span>`;
     item.addEventListener('click', async (e) => {
       e.stopPropagation();

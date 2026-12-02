@@ -2,11 +2,9 @@
  * background.ts — Service Worker（v1 + v2 合并版）
  *
  * 基于用户最新代码，追加 v2 新增逻辑：
- * 1. 启动时拉取并缓存远程配置（refreshConfig）
- * 2. SAVE_BULK_SESSION：批量存储多张图片
- * 3. FORWARD_TO_SIDEBAR：转发选中变化消息给 Sidebar
- * 4. OPEN_SIDEBAR：打开 chrome.sidePanel
- * 5. 定时刷新远程配置（24 小时）
+ * 1. SAVE_BULK_SESSION：批量存储多张图片
+ * 2. FORWARD_TO_SIDEBAR：转发选中变化消息给 Sidebar
+ * 3. OPEN_SIDEBAR：打开 chrome.sidePanel
  */
 
 const logger = createLogger('background')
@@ -16,12 +14,6 @@ export default defineBackground({
 
   main() {
     logger.log('[BulkPic Bridge] Service Worker starting...');
-
-    // ── v2：启动时刷新远程配置 ──────────────────────────────
-    refreshConfig().then(config => {
-      logger.log('[BulkPic Bridge] 远程配置加载完成, version:', config.version);
-    });
-
     // ── v2：注册 Sidebar ────────────────────────────────────
     if (chrome.sidePanel) {
       chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: false })
@@ -112,7 +104,7 @@ export default defineBackground({
 
         // 批量 URL fetch → 存 IDB → 跳转
         case 'OPEN_BULK_IMPORT': {
-          handleBulkImport(message.urls)
+          handleBulkImport(message.urls, message.preset)
             .then(url => {
               chrome.tabs.create({ url });
               sendResponse({ success: true });
@@ -191,11 +183,9 @@ export default defineBackground({
 
     // ── 定时任务 ────────────────────────────────────────────
     chrome.alarms.create('clean-sessions', { periodInMinutes: 15 });
-    chrome.alarms.create('refresh-config', { periodInMinutes: 1440 }); // 24 小时
 
     chrome.alarms.onAlarm.addListener((alarm) => {
       if (alarm.name === 'clean-sessions') cleanExpiredSessions();
-      if (alarm.name === 'refresh-config') refreshConfig();
     });
 
     logger.log('[BulkPic Bridge] Service Worker started ✅');
@@ -257,14 +247,14 @@ async function handleFetchProxy(
 /**
  * 批量 URL fetch → 存 IDB → 返回跳转 URL
  */
-async function handleBulkImport(urls: string[]): Promise<string> {
+async function handleBulkImport(urls: string[], preset?: string): Promise<string> {
   const blobs: Blob[] = [];
   for (const url of urls) {
     const blob = await fetchAction(url);
     blobs.push(blob);
   }
   const sessionId = await saveSession(blobs);
-  return buildImportUrl({ sid: sessionId, action: 'auto_run' });
+  return buildImportUrl({ sid: sessionId, action: 'auto_run', preset });
 }
 
 /**

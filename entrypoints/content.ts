@@ -42,11 +42,12 @@ export default defineContentScript({
     }
 
     const siteConfig = getSiteConfig(config, hostname);
+    const favorites = await getFavoriteTools(config);
 
 		let manager: OverlayButtonManager | null = null;
 		if(BUTTON_FORBIDEN_HOST.findIndex(item => item.indexOf(hostname) > -1) === -1){
 			// ── 初始化 OverlayButtonManager v2（三按钮） ────────────
-			manager = new OverlayButtonManager(config, hostname);
+			manager = new OverlayButtonManager(config, hostname, favorites);
 			manager.init();
 		}
 
@@ -152,8 +153,16 @@ export default defineContentScript({
       }).catch(() => {});
     });
 
+    // 收藏变化 → 实时刷新悬浮菜单（Popup 里勾选后立即生效）
+    const stopFavoritesWatcher = onFavoritesChanged(async () => {
+      if (!manager) return;
+      const latest = await getFavoriteTools(config);
+      manager.updateFavorites(latest);
+    });
+
     // 页面卸载时清理
     window.addEventListener('beforeunload', () => {
+      stopFavoritesWatcher();
       manager && manager.destroy();
     });
 

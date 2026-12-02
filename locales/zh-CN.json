@@ -11,6 +11,7 @@
 	"overlay_deselect": "取消选中",
 	"overlay_more_tools": "更多工具",
 	"overlay_all_tools": "查看全部工具 →",
+	"overlay_favorite_tools": "常用工具",
 	"popup": {
 		"brandName": "BulkPic Bridge",
     "brandTagline": "连接图片与44+个工具",
@@ -27,7 +28,39 @@
     "sendAll": "全部发送",
     "sending": "发送中...",
     "sendSelected": "发送选中 $1 张",
-    "privacyNote": "图片全程本地处理，不经过任何服务器"
+    "favoriteTools": "常用工具",
+    "chooseTools": "选择工具",
+    "done": "完成",
+    "noFavorites": "还没有常用工具，勾选你最常用的几个吧",
+    "searchTools": "搜索工具...",
+    "noToolsFound": "没有找到工具",
+    "selectedCount": "已选 $1 个",
+    "noImagesHint": "请先提取图片",
+    "privacyNote": "图片全程本地处理，不经过任何服务器",
+    "intro": "介绍",
+    "support": "请喝咖啡",
+    "qrTitle": "请我喝杯咖啡 ☕",
+    "qrSub": "微信或支付宝扫码，感谢你的支持！",
+    "wechat": "微信支付",
+    "alipay": "支付宝"
+	},
+	"intro": {
+		"badge": "浏览器扩展",
+		"title": "网页图片，一键直达 57 个工具",
+		"subtitle": "BulkPic Bridge 在任意网页识别图片，直接送入 BulkPicTools：压缩、改尺寸、裁剪、格式转换等。所有处理都在浏览器本地完成。",
+		"openSite": "访问 BulkPicTools",
+		"feature1Title": "悬停即用",
+		"feature1Desc": "图片上悬浮即出现按钮，一键发送到常用工具，或从菜单里挑选其他工具。",
+		"feature2Title": "批量提取与收藏",
+		"feature2Desc": "提取页面中的所有图片并勾选需要的，还能把最常用的工具收藏起来。",
+		"feature3Title": "隐私优先",
+		"feature3Desc": "EXIF 体检与图像处理都在浏览器本地完成，图片不会上传到任何服务器。",
+		"screenshotsTitle": "功能一览",
+		"screenshotsDesc": "以下为弹窗、侧栏与悬浮菜单的界面示意。",
+		"shotPopup": "弹窗 — 提取图片并用常用工具发送",
+		"shotSidebar": "侧栏 — 已选图片与快捷工具",
+		"shotOverlay": "悬浮菜单 — 常用工具置顶显示",
+		"footer": "为 BulkPicTools 打造"
 	},
 	"sidebar": {
 		"selected": "已选 $1 张图片",
@@ -36,6 +69,7 @@
 		"emptyDesc": "悬停图片后点击 ☐ 按钮选中",
 		"send": "发送到主站处理",
 		"sending": "正在处理 $1/$2",
-		"allTools": "查看全部工具"
+		"allTools": "查看全部工具",
+		"favoriteTools": "常用工具"
 	}
 }

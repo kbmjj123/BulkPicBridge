@@ -63,7 +63,7 @@
     <!-- 操作区 -->
     <div v-if="selectedImages.length > 0" class="action-area">
 
-      <!-- 常用工具快捷按钮 -->
+      <!-- 站点推荐工具 -->
       <div class="quick-tools">
         <button
           v-for="tool in quickToolList"
@@ -74,6 +74,22 @@
         >
           {{ getLabel(tool) }}
         </button>
+      </div>
+
+      <!-- 我的常用工具 -->
+      <div v-if="favoriteToolList.length > 0" class="favorite-tools">
+        <div class="favorite-label">{{ t('sidebar.favoriteTools') }}</div>
+        <div class="quick-tools">
+          <button
+            v-for="tool in favoriteToolList"
+            :key="tool.slug"
+            class="tool-btn tool-btn-fav"
+            :class="{ active: selectedTool === tool.slug }"
+            @click="selectedTool = tool.slug"
+          >
+            {{ getLabel(tool) }}
+          </button>
+        </div>
       </div>
 
       <!-- 主 CTA -->
@@ -102,7 +118,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import { i18n } from '#i18n';
 const { t } = i18n;
 // ── 多语言 ────────────────────────────────────────────────────
@@ -127,6 +143,8 @@ const config = ref<RemoteConfig | null>(null);
 const siteConfig = ref<SiteConfig & { minWidth: number; minHeight: number } | null>(null);
 const selectedTool = ref('image-compressor');
 const quickToolList = ref<ToolConfig[]>([]);
+const favoriteToolList = ref<ToolConfig[]>([]);
+let stopFavoritesWatcher: (() => void) | null = null;
 const isSending = ref(false);
 const sendProgress = ref(0);
 
@@ -259,9 +277,26 @@ onMounted(async () => {
   config.value = await getConfig();
   siteConfig.value = getSiteConfig(config.value, hostname);
   quickToolList.value = getMenuTools(config.value, siteConfig.value.menuTools);
-  if (quickToolList.value.length > 0) {
+  favoriteToolList.value = await getFavoriteTools(config.value);
+  if (favoriteToolList.value.length > 0) {
+    selectedTool.value = favoriteToolList.value[0].slug;
+  } else if (quickToolList.value.length > 0) {
     selectedTool.value = quickToolList.value[0].slug;
   }
+
+  // Popup 里改收藏后，侧栏实时刷新且保证当前 preset 仍有效
+  stopFavoritesWatcher = onFavoritesChanged(async () => {
+    if (!config.value) return;
+    favoriteToolList.value = await getFavoriteTools(config.value);
+    const validSlugs = new Set(
+      [...favoriteToolList.value, ...quickToolList.value].map(tool => tool.slug)
+    );
+    if (!validSlugs.has(selectedTool.value)) {
+      selectedTool.value = favoriteToolList.value[0]?.slug
+        ?? quickToolList.value[0]?.slug
+        ?? 'image-compressor';
+    }
+  });
 
   // 监听 content script 广播的选中变化
   // Sidebar 是独立页面，通过 chrome.runtime.onMessage 接收
@@ -285,6 +320,8 @@ onMounted(async () => {
     }
   }
 });
+
+onUnmounted(() => stopFavoritesWatcher?.());
 </script>
 
 <style>
@@ -468,6 +505,23 @@ body {
   background: rgba(79,70,229,0.12);
   border-color: rgba(79,70,229,0.30);
   color: #a5b4fc;
+}
+
+.favorite-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.favorite-label {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: #78716c;
+}
+.tool-btn-fav {
+  background: rgba(79,70,229,0.06);
+  border-color: rgba(79,70,229,0.18);
 }
 
 .btn-send {

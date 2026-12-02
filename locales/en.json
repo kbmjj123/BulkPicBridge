@@ -11,6 +11,7 @@
 	"overlay_deselect": "Deselect",
 	"overlay_more_tools": "More tools",
 	"overlay_all_tools": "All tools →",
+	"overlay_favorite_tools": "FAVORITES",
 	"popup": {
 		"brandName": "BulkPic Bridge",
     "brandTagline": "Connect Images to 44+ Tools",
@@ -27,7 +28,39 @@
     "sendAll": "Send All",
     "sending": "Sending...",
     "sendSelected": "Send Selected $1",
-    "privacyNote": "Images processed locally, no server upload"
+    "favoriteTools": "Favorite Tools",
+    "chooseTools": "Choose tools",
+    "done": "Done",
+    "noFavorites": "No favorite tools yet — choose the ones you use most",
+    "searchTools": "Search tools...",
+    "noToolsFound": "No tools found",
+    "selectedCount": "$1 selected",
+    "noImagesHint": "Extract images first",
+    "privacyNote": "Images processed locally, no server upload",
+    "intro": "About",
+    "support": "Buy me a coffee",
+    "qrTitle": "Buy me a coffee ☕",
+    "qrSub": "Scan with WeChat or Alipay — thanks for your support!",
+    "wechat": "WeChat Pay",
+    "alipay": "Alipay"
+	},
+	"intro": {
+		"badge": "BROWSER EXTENSION",
+		"title": "Your images, 57 tools, one click",
+		"subtitle": "BulkPic Bridge finds images on any page and sends them straight to BulkPicTools — compress, resize, crop, convert and more. Everything runs locally in your browser.",
+		"openSite": "Visit BulkPicTools",
+		"feature1Title": "Hover & go",
+		"feature1Desc": "Floating buttons appear on any image — send it to your favorite tool or pick from the menu.",
+		"feature2Title": "Batch & favorites",
+		"feature2Desc": "Extract every image on the page, select what you need, and save your most-used tools.",
+		"feature3Title": "Private by design",
+		"feature3Desc": "EXIF checks and image processing happen in your browser. Nothing is uploaded.",
+		"screenshotsTitle": "See it in action",
+		"screenshotsDesc": "Illustrations of the popup, side panel and floating menu.",
+		"shotPopup": "Popup — extract images and send with your favorite tools",
+		"shotSidebar": "Side panel — selected images and one-click tools",
+		"shotOverlay": "Floating menu — favorites pinned on any image",
+		"footer": "Made for BulkPicTools"
 	},
 	"sidebar": {
 		"selected": "$1 images selected",
@@ -36,6 +69,7 @@
 		"emptyDesc": "Hover over an image and click ☐ to select",
 		"send": "Send to BulkPicTools",
 		"sending": "Processing $1/$2",
-		"allTools": "All Tools"
+		"allTools": "All Tools",
+		"favoriteTools": "Favorite Tools"
 	}
 }
