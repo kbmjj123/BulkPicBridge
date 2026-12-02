@@ -122,10 +122,7 @@ import { ref, onMounted, onUnmounted } from 'vue'
 import { i18n } from '#i18n';
 const { t } = i18n;
 // ── 多语言 ────────────────────────────────────────────────────
-const LANG = (() => {
-  const l = (navigator.language || 'en').split('-')[0];
-  return ['zh', 'en', 'ja', 'ko'].includes(l) ? l : 'en';
-})();
+const LANG = getToolLang();
 
 
 // ── 状态 ──────────────────────────────────────────────────────

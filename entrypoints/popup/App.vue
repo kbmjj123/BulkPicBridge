@@ -244,7 +244,7 @@ const allTools = ref<ToolConfig[]>([]);
 const favoriteSlugs = ref<string[]>([]);
 const showToolPicker = ref(false);
 const toolSearch = ref('');
-const toolLang = (navigator.language || 'en').split('-')[0];
+const toolLang = getToolLang();
 
 const favoriteTools = computed(() =>
   allTools.value.filter(tool => favoriteSlugs.value.includes(tool.slug))

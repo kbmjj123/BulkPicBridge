@@ -26,8 +26,14 @@
       "label": {
         "zh": "批量压缩",
         "en": "Bulk Compress",
-        "ja": "一括圧縮",
-        "ko": "일괄 압축"
+        "ja": "画像一括圧縮",
+        "ko": "일괄 압축",
+        "zh-TW": "批量圖片壓縮",
+        "de": "Stapel-Bildkompressor",
+        "es": "Comprimir Imágenes",
+        "id": "Kompresor Gambar Massal",
+        "hi": "बल्क इमेज कंप्रेसर",
+        "fr": "Compresseur d’images en lot"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -38,8 +44,14 @@
       "label": {
         "zh": "尺寸调整",
         "en": "Bulk Resize",
-        "ja": "リサイズ",
-        "ko": "크기 조정"
+        "ja": "画像一括リサイズ",
+        "ko": "크기 조정",
+        "zh-TW": "批量修改圖片尺寸",
+        "de": "Stapel Bild Skalierer",
+        "es": "Redimensionar Imágenes",
+        "id": "Pengubah Ukuran Gambar Massal",
+        "hi": "बल्क इमेज रीसाइज़र",
+        "fr": "Redimensionneur d’images en lot"
       },
       "icon": "scaling",
       "enabled": true,
@@ -50,8 +62,14 @@
       "label": {
         "zh": "裁剪图片",
         "en": "Bulk Crop",
-        "ja": "トリミング",
-        "ko": "자르기"
+        "ja": "画像一括クロップ",
+        "ko": "자르기",
+        "zh-TW": "批量圖片裁剪",
+        "de": "Stapel Bild Zuschneider",
+        "es": "Recortar Imágenes",
+        "id": "Potong Gambar Massal",
+        "hi": "बल्क इमेज क्रॉपर",
+        "fr": "Recadrage d’images en masse"
       },
       "icon": "crop",
       "enabled": true,
@@ -62,8 +80,14 @@
       "label": {
         "zh": "添加水印",
         "en": "Watermark",
-        "ja": "透かし追加",
-        "ko": "워터마크"
+        "ja": "画像一括ウォーターマーク",
+        "ko": "워터마크",
+        "zh-TW": "圖片批量加浮水印",
+        "de": "Stapel-Bild-Wasserzeichen",
+        "es": "Añadir Marca de Agua",
+        "id": "Watermark Gambar Batch",
+        "hi": "बल्क इमेज वॉटरमार्क",
+        "fr": "Filigrane d’images en lot"
       },
       "icon": "stamp",
       "enabled": true,
@@ -74,8 +98,14 @@
       "label": {
         "zh": "去除背景",
         "en": "Remove BG",
-        "ja": "背景削除",
-        "ko": "배경 제거"
+        "ja": "背景削除ツール",
+        "ko": "배경 제거",
+        "zh-TW": "背景移除",
+        "de": "Hintergrund entfernen",
+        "es": "Quitar Fondo de Imagen con IA",
+        "id": "Penghapus Latar Belakang",
+        "hi": "बैकग्राउंड रिमूवर",
+        "fr": "Supprimeur d’arrière-plan"
       },
       "icon": "eraser",
       "enabled": true,
@@ -86,8 +116,14 @@
       "label": {
         "zh": "格式转换",
         "en": "Convert",
-        "ja": "変換",
-        "ko": "변환"
+        "ja": "画像一括変換",
+        "ko": "변환",
+        "zh-TW": "批量格式轉換",
+        "de": "Stapel-Bildkonverter",
+        "es": "Convertidor de Imágenes",
+        "id": "Pengonversi Gambar Massal",
+        "hi": "बल्क इमेज कन्वर्टर",
+        "fr": "Convertisseur d’images en masse"
       },
       "icon": "refresh-cw",
       "enabled": true,
@@ -98,8 +134,14 @@
       "label": {
         "zh": "旋转图片",
         "en": "Rotate",
-        "ja": "回転",
-        "ko": "회전"
+        "ja": "画像一括回転ツール",
+        "ko": "회전",
+        "zh-TW": "批量圖片旋轉",
+        "de": "Stapel-Bilddrehung",
+        "es": "Rotar Imágenes",
+        "id": "Pemutar Gambar Massal",
+        "hi": "इमेज रोटेटर",
+        "fr": "Rotation d’images en lot"
       },
       "icon": "rotate-cw",
       "enabled": true,
@@ -110,8 +152,14 @@
       "label": {
         "zh": "翻转图片",
         "en": "Flip",
-        "ja": "反転",
-        "ko": "뒤집기"
+        "ja": "画像一括反転ツール",
+        "ko": "뒤집기",
+        "zh-TW": "批量圖片翻轉",
+        "de": "Stapel- Bild Flipper",
+        "es": "Voltear Imagen",
+        "id": "Pembalik Gambar Massal",
+        "hi": "इमेज फ़्लिपर",
+        "fr": "Retourner des images en lot"
       },
       "icon": "flip-horizontal",
       "enabled": true,
@@ -122,8 +170,14 @@
       "label": {
         "zh": "转为 WebP",
         "en": "To WebP",
-        "ja": "WebPに変換",
-        "ko": "WebP 변환"
+        "ja": "画像をWebPに変換",
+        "ko": "WebP 변환",
+        "zh-TW": "圖片轉 WebP",
+        "de": "Bilder in WebP umwandeln",
+        "es": "Convertir a WebP",
+        "id": "Konverter Gambar ke WebP",
+        "hi": "इमेज से WebP कन्वर्टर",
+        "fr": "Convertisseur d’images vers WebP"
       },
       "icon": "image",
       "enabled": true,
@@ -134,8 +188,14 @@
       "label": {
         "zh": "转为 JPG",
         "en": "To JPG",
-        "ja": "JPGに変換",
-        "ko": "JPG 변환"
+        "ja": "画像をJPGに変換",
+        "ko": "JPG 변환",
+        "zh-TW": "圖片轉 JPG",
+        "de": "Bild in JPG Konverter",
+        "es": "Convertir a JPG",
+        "id": "Konverter Gambar ke JPG",
+        "hi": "इमेज से JPG कन्वर्टर",
+        "fr": "Convertisseur d’images vers JPG"
       },
       "icon": "image",
       "enabled": true,
@@ -146,8 +206,14 @@
       "label": {
         "zh": "转为 PNG",
         "en": "To PNG",
-        "ja": "PNGに変換",
-        "ko": "PNG 변환"
+        "ja": "画像をPNGに変換",
+        "ko": "PNG 변환",
+        "zh-TW": "圖片轉 PNG",
+        "de": "Bild in PNG Konverter",
+        "es": "Convertir a PNG",
+        "id": "Konverter Gambar ke PNG",
+        "hi": "इमेज से PNG कन्वर्टर",
+        "fr": "Convertisseur d’images vers PNG"
       },
       "icon": "image",
       "enabled": true,
@@ -158,8 +224,14 @@
       "label": {
         "zh": "PNG转JPG",
         "en": "PNG to JPG",
-        "ja": "PNG→JPG",
-        "ko": "PNG→JPG"
+        "ja": "PNGをJPGに変換",
+        "ko": "PNG→JPG",
+        "zh-TW": "PNG 轉 JPG",
+        "de": "PNG zu JPG Konverter",
+        "es": "PNG a JPG",
+        "id": "Konverter PNG ke JPG",
+        "hi": "PNG से JPG कन्वर्टर",
+        "fr": "Convertisseur PNG en JPG"
       },
       "icon": "image",
       "enabled": true,
@@ -170,8 +242,14 @@
       "label": {
         "zh": "WebP转JPG",
         "en": "WebP to JPG",
-        "ja": "WebP→JPG",
-        "ko": "WebP→JPG"
+        "ja": "WebPをJPGに変換",
+        "ko": "WebP→JPG",
+        "zh-TW": "WebP 轉 JPG",
+        "de": "WebP in JPG umwandeln",
+        "es": "WebP a JPG",
+        "id": "Konverter WebP ke JPG",
+        "hi": "WebP से JPG कन्वर्टर",
+        "fr": "Convertisseur WebP vers JPG"
       },
       "icon": "image",
       "enabled": true,
@@ -182,8 +260,14 @@
       "label": {
         "zh": "压缩至100KB",
         "en": "Compress to 100KB",
-        "ja": "100KBに圧縮",
-        "ko": "100KB로 압축"
+        "ja": "画像を100KBに圧縮",
+        "ko": "100KB로 압축",
+        "zh-TW": "圖片壓縮到 100KB",
+        "de": "Auf 100KB komprimieren",
+        "es": "Comprimir Imagen a 100KB",
+        "id": "Kompres Gambar Menjadi 100KB",
+        "hi": "इमेज को 100KB में कंप्रेस करें",
+        "fr": "Compresser une image à 100 Ko"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -194,8 +278,14 @@
       "label": {
         "zh": "压缩至200KB",
         "en": "Compress to 200KB",
-        "ja": "200KBに圧縮",
-        "ko": "200KB로 압축"
+        "ja": "画像を200KBに圧縮",
+        "ko": "200KB로 압축",
+        "zh-TW": "圖片壓縮到 200KB",
+        "de": "Bild auf 200 KB komprimieren",
+        "es": "Comprimir Imagen a 200KB",
+        "id": "Kompres Gambar ke 200KB",
+        "hi": "इमेज को 200KB में कंप्रेस करें",
+        "fr": "Compresser une image à 200 Ko"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -206,8 +296,14 @@
       "label": {
         "zh": "压缩至500KB",
         "en": "Compress to 500KB",
-        "ja": "500KBに圧縮",
-        "ko": "500KB로 압축"
+        "ja": "画像を500KBに圧縮",
+        "ko": "500KB로 압축",
+        "zh-TW": "圖片壓縮到 500KB",
+        "de": "Bild auf 500 KB komprimieren",
+        "es": "Comprimir Imagen a 500KB",
+        "id": "Kompres Gambar ke 500KB",
+        "hi": "इमेज को 500KB में कंप्रेस करें",
+        "fr": "Compresser une image à 500 Ko"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -218,8 +314,14 @@
       "label": {
         "zh": "压缩至1MB",
         "en": "Compress to 1MB",
-        "ja": "1MBに圧縮",
-        "ko": "1MB로 압축"
+        "ja": "画像を1MBに圧縮",
+        "ko": "1MB로 압축",
+        "zh-TW": "圖片壓縮到 1MB",
+        "de": "Auf 1MB komprimieren",
+        "es": "Comprimir Imagen a 1MB",
+        "id": "Kompres Gambar ke 1MB",
+        "hi": "इमेज को 1MB में कंप्रेस करें",
+        "fr": "Compresser une image à 1 Mo"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -230,8 +332,14 @@
       "label": {
         "zh": "压缩至2MB",
         "en": "Compress to 2MB",
-        "ja": "2MBに圧縮",
-        "ko": "2MB로 압축"
+        "ja": "画像を2MBに圧縮",
+        "ko": "2MB로 압축",
+        "zh-TW": "圖片壓縮到 2MB",
+        "de": "Bild auf 2 MB komprimieren",
+        "es": "Comprimir Imagen a 2MB",
+        "id": "Kompres Gambar ke 2MB",
+        "hi": "इमेज को 2MB में कंप्रेस करें",
+        "fr": "Compresser une image à 2 Mo"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -242,8 +350,14 @@
       "label": {
         "zh": "压缩至50KB",
         "en": "Compress to 50KB",
-        "ja": "50KBに圧縮",
-        "ko": "50KB로 압축"
+        "ja": "画像を50KBに圧縮",
+        "ko": "50KB로 압축",
+        "zh-TW": "圖片壓縮到 50KB",
+        "de": "Bild auf 50 KB komprimieren",
+        "es": "Comprimir Imagen a 50KB",
+        "id": "Kompres Gambar ke 50KB",
+        "hi": "इमेज को 50KB में कंप्रेस करें",
+        "fr": "Compresser une image à 50 Ko"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -254,8 +368,14 @@
       "label": {
         "zh": "YT封面",
         "en": "YT Thumbnail",
-        "ja": "YTサムネイル",
-        "ko": "YT 썸네일"
+        "ja": "YouTubeサムネイルリサイズ",
+        "ko": "YT 썸네일",
+        "zh-TW": "YouTube 封面/縮略圖尺寸調整",
+        "de": "YouTube Thumbnail Größenänderer",
+        "es": "Redimensionar Miniaturas YouTube",
+        "id": "YouTube Thumbnail Resizer",
+        "hi": "YouTube थंबनेल रीसाइज़र",
+        "fr": "Redimensionneur de miniatures YouTube"
       },
       "icon": "youtube",
       "enabled": true,
@@ -266,8 +386,14 @@
       "label": {
         "zh": "Instagram尺寸",
         "en": "Instagram Size",
-        "ja": "Instagramサイズ",
-        "ko": "인스타그램 크기"
+        "ja": "Instagram画像リサイズ",
+        "ko": "인스타그램 크기",
+        "zh-TW": "Instagram 圖片批量裁剪",
+        "de": "Instagram Bild Skalierer",
+        "es": "Redimensionar para Instagram",
+        "id": "Instagram Image Resizer",
+        "hi": "Instagram इमेज रीसाइज़र",
+        "fr": "Redimensionneur d’images Instagram"
       },
       "icon": "instagram",
       "enabled": true,
@@ -278,8 +404,14 @@
       "label": {
         "zh": "Facebook尺寸",
         "en": "Facebook Size",
-        "ja": "Facebookサイズ",
-        "ko": "페이스북 크기"
+        "ja": "Facebook画像リサイズ",
+        "ko": "페이스북 크기",
+        "zh-TW": "Facebook 圖片尺寸調整",
+        "de": "Facebook-Bild-Skalierer",
+        "es": "Redimensionar para Facebook",
+        "id": "Resizer Gambar Facebook",
+        "hi": "Facebook इमेज रीसाइज़र",
+        "fr": "Redimensionneur d’images Facebook"
       },
       "icon": "facebook",
       "enabled": true,
@@ -290,8 +422,14 @@
       "label": {
         "zh": "模糊人脸",
         "en": "Blur Faces",
-        "ja": "顔ぼかし",
-        "ko": "얼굴 흐리기"
+        "ja": "顔ぼかし・モザイク加工ツール",
+        "ko": "얼굴 흐리기",
+        "zh-TW": "批量人臉打碼",
+        "de": "Blur Faces in Fotos",
+        "es": "Difuminar Caras con IA",
+        "id": "Buat Wajah Buram di Foto",
+        "hi": "फोटो में चेहरे ब्लर करें",
+        "fr": "Flouter des visages dans les photos"
       },
       "icon": "eye-off",
       "enabled": true,
@@ -302,8 +440,14 @@
       "label": {
         "zh": "圆角图片",
         "en": "Round Corners",
-        "ja": "角丸",
-        "ko": "모서리 둥글게"
+        "ja": "画像の角丸め",
+        "ko": "모서리 둥글게",
+        "zh-TW": "圖片圓角處理",
+        "de": "Bild Ecken abrunden",
+        "es": "Esquinas Redondeadas",
+        "id": "Membulatkan Sudut Gambar",
+        "hi": "इमेज कोने गोल करें",
+        "fr": "Arrondir les coins d’une image"
       },
       "icon": "square",
       "enabled": true,
@@ -314,8 +458,14 @@
       "label": {
         "zh": "合并图片",
         "en": "Merge Images",
-        "ja": "画像合成",
-        "ko": "이미지 합치기"
+        "ja": "画像結合ツール",
+        "ko": "이미지 합치기",
+        "zh-TW": "圖片合併",
+        "de": "Merge Bilds",
+        "es": "Unir Imágenes",
+        "id": "Gabungkan Gambar",
+        "hi": "इमेज मर्ज करें",
+        "fr": "Fusionneur d’images JPG, PNG en ligne"
       },
       "icon": "layers",
       "enabled": true,
@@ -326,8 +476,14 @@
       "label": {
         "zh": "GIF压缩",
         "en": "GIF Compress",
-        "ja": "GIF圧縮",
-        "ko": "GIF 압축"
+        "ja": "GIF圧縮ツール",
+        "ko": "GIF 압축",
+        "zh-TW": "GIF 壓縮工具",
+        "de": "GIF-Kompressor",
+        "es": "Comprimir GIF",
+        "id": "GIF Compressor",
+        "hi": "GIF कंप्रेसर",
+        "fr": "Compresseur GIF"
       },
       "icon": "file-zip",
       "enabled": true,
@@ -338,8 +494,14 @@
       "label": {
         "zh": "GIF制作",
         "en": "GIF Maker",
-        "ja": "GIF作成",
-        "ko": "GIF 만들기"
+        "ja": "オンラインGIFエディター＆メーカー",
+        "ko": "GIF 만들기",
+        "zh-TW": "線上 GIF 編輯與製作工具",
+        "de": "Online GIF-Editor & Maker",
+        "es": "Crear GIF",
+        "id": "Online GIF Editor & Maker",
+        "hi": "ऑनलाइन GIF एडिटर और मेकर",
+        "fr": "Éditeur et créateur de GIF en ligne"
       },
       "icon": "film",
       "enabled": true,
@@ -350,8 +512,14 @@
       "label": {
         "zh": "GIF调整尺寸",
         "en": "GIF Resize",
-        "ja": "GIFリサイズ",
-        "ko": "GIF 크기 조정"
+        "ja": "GIFリサイズツール",
+        "ko": "GIF 크기 조정",
+        "zh-TW": "GIF 尺寸調整",
+        "de": "GIF-Skalierer",
+        "es": "Cambiar Tamaño de GIF",
+        "id": "GIF Resizer",
+        "hi": "GIF रीसाइज़र",
+        "fr": "Redimensionneur de GIF"
       },
       "icon": "scaling",
       "enabled": true,
@@ -362,8 +530,14 @@
       "label": {
         "zh": "图片转GIF",
         "en": "Images to GIF",
-        "ja": "画像→GIF",
-        "ko": "이미지→GIF"
+        "ja": "画像からGIFアニメーション作成",
+        "ko": "이미지→GIF",
+        "zh-TW": "多圖合成 GIF",
+        "de": "Bilder zu GIF Ersteller",
+        "es": "Fotos a GIF",
+        "id": "Images to GIF Maker",
+        "hi": "इमेज से GIF मेकर",
+        "fr": "Créateur d’images en GIF"
       },
       "icon": "film",
       "enabled": true,
@@ -374,8 +548,14 @@
       "label": {
         "zh": "EXIF编辑",
         "en": "EXIF Editor",
-        "ja": "EXIF編集",
-        "ko": "EXIF 편집"
+        "ja": "オンラインEXIFエディター",
+        "ko": "EXIF 편집",
+        "zh-TW": "EXIF 修改器",
+        "de": "Online EXIF Editor",
+        "es": "Editor EXIF Online",
+        "id": "Online EXIF Editor",
+        "hi": "ऑनलाइन EXIF एडिटर",
+        "fr": "Éditeur EXIF en ligne"
       },
       "icon": "file-edit",
       "enabled": true,
@@ -386,8 +566,14 @@
       "label": {
         "zh": "亮度调整",
         "en": "Brightness",
-        "ja": "明るさ調整",
-        "ko": "밝기 조정"
+        "ja": "画像明るさ調整ツール",
+        "ko": "밝기 조정",
+        "zh-TW": "圖片亮度調節",
+        "de": "Bildhelligkeit anpassen",
+        "es": "Ajustar Brillo de Imagen",
+        "id": "Pengatur Kecerahan Gambar",
+        "hi": "चित्र की चमक समायोजित करें",
+        "fr": "Ajusteur de luminosité d’image"
       },
       "icon": "sun",
       "enabled": true,
@@ -398,8 +584,14 @@
       "label": {
         "zh": "灰度图片",
         "en": "Grayscale",
-        "ja": "グレースケール",
-        "ko": "흑백"
+        "ja": "グレースケール変換ツール",
+        "ko": "흑백",
+        "zh-TW": "圖片灰度轉換",
+        "de": "Schwarz-Weiß-Foto-Converter (Graustufen)",
+        "es": "Convertir a Blanco y Negro",
+        "id": "Konverter Foto Hitam Putih (Grayscale)",
+        "hi": "ब्लैक एंड व्हाइट फोटो कन्वर्टर (ग्रेस्केल)",
+        "fr": "Convertisseur de photos noir et blanc (niveaux de gris)"
       },
       "icon": "circle-half-stroke",
       "enabled": true,
@@ -410,8 +602,14 @@
       "label": {
         "zh": "反转颜色",
         "en": "Invert Colors",
-        "ja": "色反転",
-        "ko": "색상 반전"
+        "ja": "画像色反転ツール（一括対応）",
+        "ko": "색상 반전",
+        "zh-TW": "批量反轉圖片顏色",
+        "de": "Bildfarben invertieren",
+        "es": "Invertir Colores",
+        "id": "Pembalikan Warna Gambar Massal",
+        "hi": "बल्क इमेज कलर इन्वर्टर",
+        "fr": "Inverseur de couleurs d’images"
       },
       "icon": "contrast",
       "enabled": true,
@@ -422,8 +620,14 @@
       "label": {
         "zh": "圆形裁剪",
         "en": "Circle Crop",
-        "ja": "円形切り抜き",
-        "ko": "원형 자르기"
+        "ja": "円形クロップ",
+        "ko": "원형 자르기",
+        "zh-TW": "圖片圓形裁剪",
+        "de": "Kreis Foto Zuschneider",
+        "es": "Recortar en Círculo",
+        "id": "Pemotong Gambar Lingkaran",
+        "hi": "गोल इमेज क्रॉपर",
+        "fr": "Recadrage d’image en cercle"
       },
       "icon": "circle",
       "enabled": true,
@@ -434,8 +638,14 @@
       "label": {
         "zh": "证件照裁剪",
         "en": "Passport Crop",
-        "ja": "証明写真",
-        "ko": "여권 사진"
+        "ja": "証明写真クロップ",
+        "ko": "여권 사진",
+        "zh-TW": "證件照裁剪",
+        "de": "Passport Foto Zuschnitt",
+        "es": "Recortar Foto de Carnet",
+        "id": "Pemotong Foto Paspor",
+        "hi": "पासपोर्ट फोटो क्रॉपर",
+        "fr": "Recadreur de photos de passeport"
       },
       "icon": "user-square",
       "enabled": true,
@@ -446,8 +656,14 @@
       "label": {
         "zh": "2x2英寸裁剪",
         "en": "2x2 Photo",
-        "ja": "2x2写真",
-        "ko": "2x2 사진"
+        "ja": "2x2写真クロップ",
+        "ko": "2x2 사진",
+        "zh-TW": "2x2 照片裁剪 (美籤專用)",
+        "de": "2x2 Foto Zuschneider",
+        "es": "Recortar Foto 2×2",
+        "id": "Cropper Foto 2x2",
+        "hi": "2x2 फोटो क्रॉपर",
+        "fr": "Recadrage photo 2x2"
       },
       "icon": "user-square",
       "enabled": true,
@@ -458,7 +674,13 @@
       "label": {
         "en": "Compress Image to 20KB",
         "zh": "图片压缩到 20KB",
-        "ja": "画像を20KBに圧縮"
+        "ja": "画像を20KBに圧縮",
+        "zh-TW": "圖片壓縮到 20KB",
+        "de": "Bild auf 20 KB komprimieren",
+        "es": "Comprimir Imagen a 20KB",
+        "id": "Kompres Gambar ke 20KB",
+        "hi": "इमेज को 20KB में कंप्रेस करें",
+        "fr": "Compresser une image à 20 Ko"
       },
       "icon": "minimize-2-20kb",
       "enabled": true,
@@ -469,7 +691,13 @@
       "label": {
         "en": "Reddit PFP Compressor",
         "zh": "Reddit 头像压缩器",
-        "ja": "Reddit プロフィール画像圧縮"
+        "ja": "Reddit プロフィール画像圧縮",
+        "zh-TW": "Reddit 頭像壓縮器",
+        "de": "Reddit Avatar Kompressor",
+        "es": "Compresor de Avatar Reddit",
+        "id": "Reddit PFP Compressor",
+        "hi": "Reddit PFP कंप्रेसर",
+        "fr": "Compresseur Avatar Reddit"
       },
       "icon": "circle-user-round",
       "enabled": true,
@@ -480,7 +708,13 @@
       "label": {
         "en": "Image to AVIF Converter",
         "zh": "图片转 AVIF",
-        "ja": "画像をAVIFに変換"
+        "ja": "画像をAVIFに変換",
+        "zh-TW": "圖片轉 AVIF",
+        "de": "Bild zu AVIF Konverter",
+        "es": "Convertidor de Imágenes a AVIF",
+        "id": "Konverter Gambar ke AVIF",
+        "hi": "इमेज से AVIF कन्वर्टर",
+        "fr": "Convertisseur d'Images vers AVIF"
       },
       "icon": "image-up",
       "enabled": true,
@@ -491,7 +725,13 @@
       "label": {
         "en": "Twitter Image Resizer",
         "zh": "Twitter 图片尺寸调整",
-        "ja": "Twitter画像リサイザー"
+        "ja": "Twitter画像リサイザー",
+        "zh-TW": "Twitter 圖片尺寸調整",
+        "de": "Twitter Bildgrößenänderer",
+        "es": "Redimensionador de Imágenes Twitter",
+        "id": "Twitter Image Resizer",
+        "hi": "Twitter इमेज रीसाइज़र",
+        "fr": "Redimensionneur d'images Twitter"
       },
       "icon": "twitter",
       "enabled": true,
@@ -502,7 +742,13 @@
       "label": {
         "en": "4x6 Photo Resizer & Cropper",
         "zh": "4x6 照片尺寸调整与裁剪",
-        "ja": "4x6写真リサイザー"
+        "ja": "4×6インチ写真リサイザー",
+        "zh-TW": "4x6 照片尺寸調整與裁剪",
+        "de": "4×6-Foto-Größenänderer",
+        "es": "Redimensionador de fotos 4×6",
+        "id": "Pengubah Ukuran Foto 4×6",
+        "hi": "4×6 फ़ोटो रीसाइज़र",
+        "fr": "Redimensionneur de photo 4×6"
       },
       "icon": "frame",
       "enabled": true,
@@ -513,7 +759,13 @@
       "label": {
         "en": "Resize Image to 100×100 Pixels",
         "zh": "调整图片尺寸至 100×100 像素",
-        "ja": "画像を100×100ピクセルにリサイズ"
+        "ja": "画像を100×100ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 100×100 像素",
+        "de": "Bild auf 100x100 ändern",
+        "es": "Redimensionar Imagen a 100×100 Píxeles",
+        "id": "Ubah Ukuran Gambar Menjadi 100×100 Piksel",
+        "hi": "100×100 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner une image en 100×100 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -524,7 +776,13 @@
       "label": {
         "en": "Resize Image to 128×128 Pixels",
         "zh": "调整图片尺寸至 128×128 像素",
-        "ja": "画像を128×128ピクセルにリサイズ"
+        "ja": "画像を128×128ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 128×128 像素",
+        "de": "Bild auf 128x128 ändern",
+        "es": "Redimensionar Imagen a 128×128 Píxeles",
+        "id": "Ubah Ukuran Gambar Menjadi 128×128 Piksel",
+        "hi": "128×128 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner une image en 128×128 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -535,7 +793,13 @@
       "label": {
         "en": "Resize Image to 200×200 Pixels",
         "zh": "调整图片尺寸至 200×200 像素",
-        "ja": "画像を200×200ピクセルにリサイズ"
+        "ja": "画像を200×200ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 200×200 像素",
+        "de": "Bild auf 200x200 ändern",
+        "es": "Redimensionar Imagen a 200×200 Píxeles",
+        "id": "Ubah Ukuran Gambar ke 200×200 Piksel",
+        "hi": "200×200 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner une image en 200×200 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -546,7 +810,13 @@
       "label": {
         "en": "Resize Image to 256×256 Pixels",
         "zh": "调整图片尺寸至 256×256 像素",
-        "ja": "画像を256×256ピクセルにリサイズ"
+        "ja": "画像を256×256ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 256×256 像素",
+        "de": "Bild auf 256x256 ändern",
+        "es": "Redimensionar Imagen a 256×256 Píxeles",
+        "id": "Ubah Ukuran Gambar Menjadi 256×256 Piksel",
+        "hi": "256×256 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner une image en 256×256 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -557,7 +827,13 @@
       "label": {
         "en": "Resize Image to 512×512 Pixels",
         "zh": "调整图片尺寸至 512×512 像素",
-        "ja": "画像を512×512ピクセルにリサイズ"
+        "ja": "画像を512×512ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 512×512 像素",
+        "de": "Bild auf 512x512 ändern",
+        "es": "Redimensionar Imagen a 512×512 Píxeles",
+        "id": "Ubah Ukuran Gambar menjadi 512×512 Piksel",
+        "hi": "512×512 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner l’image en 512x512"
       },
       "icon": "scaling",
       "enabled": true,
@@ -568,7 +844,13 @@
       "label": {
         "en": "Resize Image to 1280×720 Pixels",
         "zh": "调整图片尺寸至 1280×720 像素",
-        "ja": "画像を1280×720ピクセルにリサイズ"
+        "ja": "画像を1280×720ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 1280×720 像素",
+        "de": "Bild auf 1280x720 ändern",
+        "es": "Redimensionar Imagen a 1280×720 Píxeles",
+        "id": "Ubah Ukuran Gambar ke 1280×720 Piksel",
+        "hi": "चित्र को 1280×720 पिक्सेल में बदलें",
+        "fr": "Redimensionner une image en 1280×720 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -579,7 +861,13 @@
       "label": {
         "en": "Resize Image to 1200×1200 Pixels",
         "zh": "调整图片尺寸至 1200×1200 像素",
-        "ja": "画像を1200×1200ピクセルにリサイズ"
+        "ja": "画像を1200×1200ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 1200×1200 像素",
+        "de": "Bild auf 1200x1200 ändern",
+        "es": "Redimensionar Imagen a 1200×1200 Píxeles",
+        "id": "Ubah Ukuran Gambar ke 1200×1200 Piksel",
+        "hi": "1200×1200 पिक्सल में तस्वीर का आकार बदलें",
+        "fr": "Redimensionner l’image en 1200x1200"
       },
       "icon": "scaling",
       "enabled": true,
@@ -590,7 +878,13 @@
       "label": {
         "en": "Resize Image to 1500×1000 Pixels",
         "zh": "调整图片尺寸至 1500×1000 像素",
-        "ja": "画像を1500×1000ピクセルにリサイズ"
+        "ja": "画像を1500×1000ピクセルにリサイズ",
+        "zh-TW": "調整圖片尺寸至 1500×1000 像素",
+        "de": "Bild auf 1500x1000 ändern",
+        "es": "Redimensionar Imagen a 1500×1000 Píxeles",
+        "id": "Ubah Ukuran Gambar Menjadi 1500×1000 Piksel",
+        "hi": "1500x1000 इमेज रीसाइज़ करें",
+        "fr": "Redimensionner une image en 1500×1000 pixels"
       },
       "icon": "scaling",
       "enabled": true,
@@ -601,7 +895,13 @@
       "label": {
         "en": "Adjust Image Contrast",
         "zh": "图片对比度调整",
-        "ja": "画像コントラスト調整"
+        "ja": "画像コントラスト調整",
+        "zh-TW": "圖片對比度調整",
+        "de": "Bildkontrast anpassen",
+        "es": "Ajustar Contraste de Imagen",
+        "id": "Sesuaikan Kontras Gambar",
+        "hi": "इमेज कंट्रास्ट समायोजित करें",
+        "fr": "Ajuster le Contraste d'Image"
       },
       "icon": "contrast",
       "enabled": true,
@@ -612,7 +912,13 @@
       "label": {
         "en": "Split Image",
         "zh": "图片分割",
-        "ja": "画像分割"
+        "ja": "画像分割",
+        "zh-TW": "圖片分割",
+        "de": "Split Bild",
+        "es": "Dividir Imagen",
+        "id": "Split Image",
+        "hi": "इमेज स्प्लिट करें",
+        "fr": "Diviser une image"
       },
       "icon": "grid-2x2",
       "enabled": true,
@@ -623,7 +929,13 @@
       "label": {
         "en": "Pixelate Image",
         "zh": "图片像素化",
-        "ja": "画像をピクセル化"
+        "ja": "画像をピクセル化",
+        "zh-TW": "圖片像素化",
+        "de": "Pixelate Bild",
+        "es": "Pixelar Imagen",
+        "id": "Pixelasi Gambar",
+        "hi": "इमेज पिक्सलेट करें",
+        "fr": "Pixelliser une image"
       },
       "icon": "grid-3x3",
       "enabled": true,
@@ -634,7 +946,13 @@
       "label": {
         "en": "Glitch Effect Generator",
         "zh": "故障效果生成器",
-        "ja": "グリッチエフェクトジェネレーター"
+        "ja": "グリッチエフェクトジェネレーター",
+        "zh-TW": "故障藝術效果產生器",
+        "de": "Glitch-Effekt-Generator",
+        "es": "Generador de Efectos Glitch",
+        "id": "Generator Efek Glitch",
+        "hi": "ग्लिच इफ़ेक्ट जनरेटर",
+        "fr": "Générateur d'Effets Glitch"
       },
       "icon": "sparkles",
       "enabled": true,
@@ -645,7 +963,13 @@
       "label": {
         "en": "Free AI Image Upscaler to Convert Photos to 4K Resolution",
         "zh": "AI 图片变清晰",
-        "ja": "AI画像高画質化"
+        "ja": "AI画像高画質化",
+        "zh-TW": "AI 圖片高清化",
+        "de": "KI-Bildupscaler",
+        "es": "Mejorar Calidad de Imagen con IA",
+        "id": "AI Image Upscaler",
+        "hi": "AI इमेज अपस्केलर",
+        "fr": "Upscaler d’images IA"
       },
       "icon": "zoom-in",
       "enabled": true,
@@ -656,7 +980,13 @@
       "label": {
         "en": "Image to HD Converter",
         "zh": "图片转高清",
-        "ja": "画像をHDに変換"
+        "ja": "画像をHDに変換",
+        "zh-TW": "AI 圖片高清化",
+        "de": "Bild HD konvertieren",
+        "es": "Convertir Imagen a HD",
+        "id": "Konverter Gambar ke HD",
+        "hi": "इमेज को HD कन्वर्टर",
+        "fr": "Convertir Image en HD"
       },
       "icon": "sparkles",
       "enabled": true,
@@ -667,7 +997,13 @@
       "label": {
         "en": "Unpixelate Image",
         "zh": "图片去像素化",
-        "ja": "画像のピクセル化解除"
+        "ja": "画像のピクセル化解除",
+        "zh-TW": "圖片去像素化",
+        "de": "Bild entpixeln",
+        "es": "Despixelar Imagen",
+        "id": "Hapus Piksel dari Gambar",
+        "hi": "इमेज से पिक्सेल हटाएँ",
+        "fr": "Dépixeliser une image"
       },
       "icon": "scan",
       "enabled": true,
@@ -678,7 +1014,13 @@
       "label": {
         "en": "Watermark Remover",
         "zh": "去水印工具",
-        "ja": "透かし除去ツール"
+        "ja": "透かし除去ツール",
+        "zh-TW": "去浮水印工具",
+        "de": "Wasserzeichen entfernen",
+        "es": "Eliminar Marca de Agua con IA",
+        "id": "Penghapus Watermark",
+        "hi": "वॉटरमार्क रिमूवर",
+        "fr": "Supprimeur de filigrane"
       },
       "icon": "eraser",
       "enabled": true,

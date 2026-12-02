@@ -61,8 +61,16 @@ import { i18n } from '#i18n';
 const { t } = i18n;
 
 const mainSite = 'https://bulkpictools.com';
-const uiLang = (browser.i18n.getUILanguage() || 'en').split('-')[0];
-const shotLang = uiLang === 'zh' ? 'zh-CN' : 'en';
+const uiLang = getUILang();
+const shotLang = uiLang === 'zh-TW' || uiLang === 'zh-HK'
+  ? 'zh-TW'
+  : uiLang.startsWith('zh') ? 'zh-CN'
+  : uiLang.startsWith('ja') ? 'ja'
+  : uiLang.startsWith('de') ? 'de'
+  : uiLang.startsWith('es') ? 'es'
+  : uiLang.startsWith('id') ? 'id'
+  : uiLang.startsWith('hi') ? 'hi'
+  : uiLang.startsWith('fr') ? 'fr' : 'en';
 
 const screenshots = {
   en: {
@@ -74,6 +82,41 @@ const screenshots = {
     popup: browser.runtime.getURL('/screenshots/popup-zh-CN.png'),
     sidebar: browser.runtime.getURL('/screenshots/sidebar-zh-CN.png'),
     overlay: browser.runtime.getURL('/screenshots/overlay-zh-CN.png'),
+  },
+  'zh-TW': {
+    popup: browser.runtime.getURL('/screenshots/popup-zh-TW.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-zh-TW.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-zh-TW.png'),
+  },
+  ja: {
+    popup: browser.runtime.getURL('/screenshots/popup-ja.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-ja.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-ja.png'),
+  },
+  de: {
+    popup: browser.runtime.getURL('/screenshots/popup-de.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-de.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-de.png'),
+  },
+  es: {
+    popup: browser.runtime.getURL('/screenshots/popup-es.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-es.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-es.png'),
+  },
+  id: {
+    popup: browser.runtime.getURL('/screenshots/popup-id.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-id.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-id.png'),
+  },
+  hi: {
+    popup: browser.runtime.getURL('/screenshots/popup-hi.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-hi.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-hi.png'),
+  },
+  fr: {
+    popup: browser.runtime.getURL('/screenshots/popup-fr.png'),
+    sidebar: browser.runtime.getURL('/screenshots/sidebar-fr.png'),
+    overlay: browser.runtime.getURL('/screenshots/overlay-fr.png'),
   },
 };
 

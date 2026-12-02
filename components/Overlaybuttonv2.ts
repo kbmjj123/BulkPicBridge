@@ -7,10 +7,7 @@
 
 
 // ── 语言检测 ─────────────────────────────────────────────────
-const LANG = (() => {
-  const l = (navigator.language || 'en').split('-')[0];
-  return ['zh', 'en', 'ja', 'ko'].includes(l) ? l : 'en';
-})();
+const LANG = getToolLang();
 
 // ── i18n 快捷方式 ──────────────────────────────────────────────
 const t = (key: string): string => (browser.i18n as any).getMessage(key) || key;

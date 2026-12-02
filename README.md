@@ -25,6 +25,8 @@ bulkpic-bridge/
 │   └── options/               # 扩展介绍页（从 Popup 打开，含主站外链与双语截图）
 
 > Popup 底部提供「请喝咖啡 / Buy me a coffee」入口：中文环境弹微信/支付宝二维码（`public/qr/`，以 data URI 内联），其他语言跳转 Ko-fi（`https://ko-fi.com/kbmjj123`）。
+
+> 插件界面与工具标签支持 9 种语言：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`。界面文案在 `locales/`，工具标签在 `menu-config.json` 的 `label` 中，介绍页截图按浏览器语言自动选择对应版本。
 │
 ├── utils/                     # 具名导出由 WXT 自动注入为全局，无需 import
 │   ├── config.ts              # 内置配置（工具、站点、黑名单、图片过滤）
