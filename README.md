@@ -1,6 +1,6 @@
 # BulkPic Bridge — 浏览器插件
 
-> 从任意网页一键将图片送入 bulkpictools.com 的 57 个图片处理工具 · 图片全程本地处理，零上传 · 当前版本 v1.1.2
+> 从任意网页一键将图片送入 bulkpictools.com 的 57 个图片处理工具 · 图片全程本地处理，零上传 · 当前版本 v1.2.0
 
 基于 WXT + Vue 3 的 Chrome MV3 / Firefox 扩展，包含悬浮图片操作按钮、全页批量提取、Chrome Side Panel 多选批量发送，以及纯客户端 EXIF 隐私体检。
 

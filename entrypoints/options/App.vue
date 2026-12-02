@@ -48,7 +48,7 @@
       </section>
 
       <footer class="mt-16 border-t border-white/5 pt-6 text-center text-xs text-[#78716c]">
-        {{ t('intro.footer') }} · v1.1.2 ·
+        {{ t('intro.footer') }} · v1.2.0 ·
         <a :href="mainSite" target="_blank" class="text-[#818cf8] hover:underline">bulkpictools.com</a>
       </footer>
     </main>

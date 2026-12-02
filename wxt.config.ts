@@ -16,7 +16,7 @@ export default defineConfig({
     description: '__MSG_extDescription__',
 		default_locale: 'en',
 		homepage_url: 'https://bulkpictools.com',
-    version: '1.1.2',
+    version: '1.2.0',
     permissions: ['contextMenus', 'tabs', 'alarms', 'storage', 'sidePanel'],
     host_permissions: ['<all_urls>'],
     action: {
