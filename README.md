@@ -1,6 +1,6 @@
 # BulkPic Bridge — 浏览器插件
 
-> 从任意网页一键将图片送入 bulkpictools.com 的 29+ 个图片处理工具 · 图片全程本地处理，零上传 · 当前版本 v1.1.2
+> 从任意网页一键将图片送入 bulkpictools.com 的 57 个图片处理工具 · 图片全程本地处理，零上传 · 当前版本 v1.1.2
 
 基于 WXT + Vue 3 的 Chrome MV3 / Firefox 扩展，包含悬浮图片操作按钮、全页批量提取、Chrome Side Panel 多选批量发送，以及纯客户端 EXIF 隐私体检。
 
@@ -46,7 +46,8 @@ bulkpic-bridge/
 │   └── Overlaybuttonv2.ts     # 悬浮三按钮（原生 DOM + Shadow DOM）
 ├── locales/                   # en.json / zh-CN.json
 ├── assets/                    # icon.svg / main.css
-├── public/                    # 图标、menu-config.local.json、screenshots/（中英双语界面图，当前为示意图；替换为真实截图的步骤见 docs/real-screenshots.md）
+├── public/                    # 图标、menu-config.local.json、screenshots/（中英双语真实浏览器截图）
+├── store-assets/              # 应用市场素材：中英双语 1280×720 截图 + 三类宣传图（不打包进插件）
 └── docs/                      # 发行说明与设计文档
 ```
 

@@ -11,7 +11,8 @@
     "lib": ["ESNext", "DOM", "DOM.Iterable"],
     "types": ["chrome", "wxt/browser"],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "#i18n": ["./.wxt/i18n/index.ts"]
     },
   },
   "include": ["**/*.ts", "**/*.vue", ".wxt/wxt.d.ts"],

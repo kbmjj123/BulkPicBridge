@@ -1,5 +1,13 @@
 import { defineConfig } from 'wxt';
 
+const geckoSettings = {
+  id: 'bulkpic-bridge@bulkpictools.com',
+  data_collection_permissions: {
+    required: ['none'],
+    optional: [],
+  },
+};
+
 // See https://wxt.dev/api/config.html
 export default defineConfig({
   modules: ['@wxt-dev/module-vue', '@wxt-dev/i18n/module'],
@@ -7,6 +15,7 @@ export default defineConfig({
     name: '__MSG_extName__',
     description: '__MSG_extDescription__',
 		default_locale: 'en',
+		homepage_url: 'https://bulkpictools.com',
     version: '1.1.2',
     permissions: ['contextMenus', 'tabs', 'alarms', 'storage', 'sidePanel'],
     host_permissions: ['<all_urls>'],
@@ -35,13 +44,9 @@ export default defineConfig({
       extension_pages: "script-src 'self'; object-src 'self'",
     },
 		browser_specific_settings: {
-      gecko: {
-        id: 'bulkpic-bridge@bulkpictools.com',
-        data_collection_permissions: {
-          required: [],
-          optional: [],
-        }
-      }
+      // AMO 自 2025-11-03 起要求声明 data_collection_permissions。
+      // WXT 0.20 的 Gecko 类型尚未包含该字段，用变量承载以避免字面量多余属性检查。
+      gecko: geckoSettings
     }
   },
   vite: () => ({
