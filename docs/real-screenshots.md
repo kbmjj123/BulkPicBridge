@@ -1,6 +1,6 @@
 # 截图与应用市场素材
 
-`public/screenshots/` 下共 27 张图，覆盖 9 种语言 × 3 个场景（popup / sidebar / overlay），均为**真实 Chromium 渲染的扩展界面截图**，不再是示意图。素材于 2026-12-02 更新。
+`public/screenshots/` 下共 27 张图，覆盖 9 种语言 × 3 个场景（popup / sidebar / overlay），均为**真实 Chromium 渲染的扩展界面截图**，不再是示意图。素材于 2026-12-02 更新。截图以 WebP 格式打包（由原始 PNG 经 `cwebp -q 80` 转换，总体积约 7.9MB → 1.1MB），以控制扩展包体积；应用市场上传仍使用 `store-assets/` 下的 PNG。
 
 - `en` / `zh-CN`：由 Chromium 加载扩展后真实交互抓取（见下方步骤）。
 - `zh-TW` / `ja` / `de` / `es` / `id` / `hi` / `fr`：用同样的 Chromium 渲染真实扩展页面，文案与工具标签先固定为对应语言，再注入示例图片/工具节点后截取；悬浮菜单为真实悬停点击所得。
@@ -13,9 +13,9 @@
 
 | 文件 | 内容 |
 |---|---|
-| `public/screenshots/popup-<lang>.png` | Popup：已提取 9 张图片 + 常用工具 |
-| `public/screenshots/sidebar-<lang>.png` | Side Panel：6 张已选图片 + 工具 + 发送按钮 |
-| `public/screenshots/overlay-<lang>.png` | 悬浮按钮 + 展开菜单 |
+| `public/screenshots/popup-<lang>.webp` | Popup：已提取 9 张图片 + 常用工具 |
+| `public/screenshots/sidebar-<lang>.webp` | Side Panel：6 张已选图片 + 工具 + 发送按钮 |
+| `public/screenshots/overlay-<lang>.webp` | 悬浮按钮 + 展开菜单 |
 
 `lang` 取值：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`。介绍页按 `browser.i18n.getUILanguage()` 自动选择对应版本。
 

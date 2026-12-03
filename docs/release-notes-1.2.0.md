@@ -14,7 +14,7 @@
 
 ### 🖼️ 介绍页与截图
 - 扩展内介绍页（从 Popup 的「介绍」按钮打开）含主站外链与功能介绍。
-- `public/screenshots/` 共 27 张截图（9 语言 × popup / sidebar / overlay），按浏览器界面语言自动选择对应版本。
+- `public/screenshots/` 共 27 张 WebP 截图（9 语言 × popup / sidebar / overlay），按浏览器界面语言自动选择对应版本；改用 WebP 后截图总体积从 7.9MB 降至 1.1MB。
 
 ### ☕ 支持入口
 - Popup 底部新增「请喝咖啡 / Buy me a coffee」入口：中文环境弹微信/支付宝二维码（图片以 data URI 内联），其他语言跳转 Ko-fi。
