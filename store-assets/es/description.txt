@@ -10,7 +10,7 @@ FUNCIONES PRINCIPALES
 • Herramientas favoritas — Fija las herramientas más usadas. Los favoritos se sincronizan al instante entre popup, panel lateral y menú flotante.
 • Control de privacidad EXIF — Haz clic derecho sobre una imagen para inspeccionar datos GPS, cámara y fecha incrustados. Se procesa localmente; nada sale de tu dispositivo.
 • 57 herramientas — Compresión a tamaño exacto (20KB–2MB), cambio de tamaño, recorte, conversión de formato (WebP/JPG/PNG/AVIF/GIF), marcas de agua, eliminación de fondo, desenfoque de rostros y más.
-• Funciona en todas partes — Adaptadores dedicados para Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT y Stability AI, además de un modo universal para cualquier otro sitio.
+• Funciona en todas partes — Detección inteligente de imágenes con un modo universal que funciona en prácticamente cualquier sitio.
 
 PRIVACIDAD PRIMERO
 

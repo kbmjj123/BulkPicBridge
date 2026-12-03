@@ -3,7 +3,7 @@
     "message": "BulkPicBridge"
   },
   "extDescription": {
-    "message": "किसी भी वेब पेज की छवि को एक क्लिक में BulkPicTools पर भेजें। Midjourney, Doubao, Unsplash, Google Drive और कई अन्य साइटों पर काम करता है।"
+    "message": "किसी भी वेब पेज की छवि को एक क्लिक में BulkPicTools पर भेजें। छवि-युक्त पृष्ठों पर काम करता है।"
   },
 	"send_to_bulkpictools": "BulkPicTools पर भेजें",
 	"view_privacy_risk": "गोपनीयता जोखिम देखें",

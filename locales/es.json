@@ -3,7 +3,7 @@
     "message": "BulkPicBridge"
   },
   "extDescription": {
-    "message": "Envía cualquier imagen de una página web a BulkPicTools con un solo clic. Funciona con Midjourney, Doubao, Unsplash, Google Drive y más."
+    "message": "Envía cualquier imagen de una página web a BulkPicTools con un solo clic. Funciona en páginas con muchas imágenes."
   },
 	"send_to_bulkpictools": "Enviar a BulkPicTools",
 	"view_privacy_risk": "Ver riesgo de privacidad",

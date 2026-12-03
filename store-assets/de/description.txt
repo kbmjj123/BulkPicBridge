@@ -10,7 +10,7 @@ HAUPTFUNKTIONEN
 • Favoriten-Werkzeuge — Hefte deine meistgenutzten Tools an. Favoriten synchronisieren sich sofort zwischen Popup, Seitenbereich und schwebendem Menü.
 • EXIF-Datenschutzcheck — Klicke mit der rechten Maustaste auf ein Bild, um eingebettete GPS-Daten, Kamerainfos und Zeitstempel zu prüfen. Läuft lokal, keine Daten verlassen dein Gerät.
 • 57 Werkzeuge — Komprimierung auf exakte Größe (20KB–2MB), Größenänderung, Zuschneiden, Formatkonvertierung (WebP/JPG/PNG/AVIF/GIF), Wasserzeichen, Hintergrundentfernung, Gesichtsunschärfe und mehr.
-• Überall einsetzbar — Spezielle Adapter für Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT und Stability AI, plus ein Universalmodus für alle anderen Seiten.
+• Überall einsetzbar — Intelligente Bilderkennung mit einem Universalmodus für nahezu alle Websites.
 
 DATENSCHUTZ ZUERST
 

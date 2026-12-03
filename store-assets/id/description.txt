@@ -10,7 +10,7 @@ FITUR UTAMA
 • Alat favorit — Sematkan alat yang paling sering dipakai. Favorit tersinkronisasi secara instan antara popup, panel samping, dan menu mengambang.
 • Cek privasi EXIF — Klik kanan gambar untuk memeriksa data GPS, kamera, dan stempel waktu yang tertanam. Diproses lokal, tidak ada data yang keluar dari perangkat Anda.
 • 57 alat — Kompresi ke ukuran pasti (20KB–2MB), ubah ukuran, pangkas, konversi format (WebP/JPG/PNG/AVIF/GIF), tanda air, hapus latar, kabur wajah, dan masih banyak lagi.
-• Berfungsi di mana saja — Adapter khusus untuk Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT, dan Stability AI, plus mode universal untuk situs lain.
+• Berfungsi di mana saja — Deteksi gambar cerdas dengan mode universal yang berfungsi di hampir semua situs.
 
 PRIVASI DIUTAMAKAN
 

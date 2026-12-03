@@ -3,7 +3,7 @@
     "message": "BulkPicBridge"
   },
   "extDescription": {
-    "message": "ウェブページの画像を BulkPicTools へワンクリックで送信。Midjourney、豆包、Unsplash、Google Drive など多くのサイトに対応。"
+    "message": "ウェブページの画像を BulkPicTools へワンクリックで送信。画像の多いページならどこでも使えます。"
   },
 	"send_to_bulkpictools": "BulkPicTools に送信",
 	"view_privacy_risk": "プライバシーリスクを確認",

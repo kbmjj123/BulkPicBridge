@@ -10,7 +10,7 @@ FONCTIONNALITÉS PRINCIPALES
 • Outils favoris — Épinglez vos outils les plus utilisés. Les favoris se synchronisent instantanément entre le popup, le panneau latéral et le menu flottant.
 • Contrôle de confidentialité EXIF — Faites un clic droit sur une image pour inspecter les données GPS, l'appareil photo et les horodatages intégrés. Traitement local, aucune donnée ne quitte votre appareil.
 • 57 outils — Compression à une taille exacte (20 Ko–2 Mo), redimensionnement, recadrage, conversion de format (WebP/JPG/PNG/AVIF/GIF), filigranes, suppression de fond, floutage des visages, et plus encore.
-• Partout — Adaptateurs dédiés pour Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT et Stability AI, plus un mode universel pour tous les autres sites.
+• Partout — Détection intelligente des images avec un mode universel qui fonctionne sur presque tous les sites.
 
 LA CONFIDENTIALITÉ D'ABORD
 

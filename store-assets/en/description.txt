@@ -10,7 +10,7 @@ KEY FEATURES
 • Favorite tools — Pin the tools you use most. Favorites sync instantly across popup, side panel and floating menu.
 • EXIF privacy check — Right-click any image to inspect embedded GPS, camera and timestamp data. Runs locally, nothing leaves your device.
 • 57 tools — Compress to an exact size (20KB–2MB), resize, crop, convert (WebP/JPG/PNG/AVIF/GIF), add watermarks, remove backgrounds, blur faces, and more.
-• Works everywhere — Dedicated adapters for Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT and Stability AI, plus a universal mode for all other sites.
+• Works everywhere — Smart image detection with a universal mode that works on virtually any website.
 
 PRIVACY FIRST
 

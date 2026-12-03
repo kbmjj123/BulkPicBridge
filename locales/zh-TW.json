@@ -3,7 +3,7 @@
     "message": "BulkPicBridge"
   },
   "extDescription": {
-    "message": "可將任意網頁圖片傳送至 BulkPicTools。支援 Midjourney、豆包、Unsplash、Google Drive 等眾多平台。"
+    "message": "可將任意網頁圖片一鍵傳送至 BulkPicTools，各類圖片密集的網頁均可使用。"
   },
 	"send_to_bulkpictools": "發送到 BulkPicTools",
 	"view_privacy_risk": "查看隱私風險",
