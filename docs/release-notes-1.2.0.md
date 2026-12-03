@@ -2,7 +2,7 @@
 
 ## What's New（商店粘贴版：`store-assets/<语言>/whats-new.txt`）
 
-9 种语言均有对应文案：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`，可直接粘贴到各商店后台的版本说明栏（英文 447 字符，其余均在 Chrome Web Store 500 字符限制内）。
+9 种语言均有对应文案：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`，可直接粘贴到各商店后台的版本说明栏（全部在 Chrome Web Store 500 字符限制内，最高为法语 497 字符）。
 
 ### 🌐 九种语言
 - 新增 7 种界面语言：繁体中文、日语、德语、西班牙语、印度尼西亚语、印地语、法语；加上原有的英文与简体中文，共 9 种。
