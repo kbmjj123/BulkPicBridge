@@ -25,14 +25,26 @@
 
 | 文件 | 用途 | 尺寸 |
 |---|---|---|
-| `screenshot-1-popup.png` | 商店截图 1：全页提取 | 1280×720 |
-| `screenshot-2-sidebar.png` | 商店截图 2：侧栏批量处理 | 1280×720 |
-| `screenshot-3-overlay.png` | 商店截图 3：悬浮菜单 | 1280×720 |
+| `screenshot-1-popup.png` | 商店截图 1：全页提取 | 1280×800 |
+| `screenshot-2-sidebar.png` | 商店截图 2：侧栏批量处理 | 1280×800 |
+| `screenshot-3-overlay.png` | 商店截图 3：悬浮菜单 | 1280×800 |
 | `promo-small-440x280.png` | Chrome/Edge 小宣传图 | 440×280 |
 | `promo-large-920x680.png` | Chrome/Edge 大宣传图 | 920×680 |
 | `promo-marquee-1400x560.png` | Chrome/Edge 顶部横幅 | 1400×560 |
 
-Chrome Web Store 最多上传 5 张截图，建议使用上述 3 张 1280×720 图；AMO（Firefox）同样接受这些截图，宣传图非必需。
+Chrome Web Store / Edge 官方推荐截图尺寸为 1280×800（16:10），最多上传 5 张；上述 3 张均符合。AMO（Firefox）接受 1280×800 或 640×400，同样可用；宣传图非必需。
+
+## 商店文案
+
+`store-assets/<语言>/` 下每个语言目录还有 3 个纯文本文案文件，直接复制粘贴到各商店后台对应栏位：
+
+| 文件 | 用途 | 限制 |
+|---|---|---|
+| `short-description.txt` | 简短描述 / Summary（搜索结果中显示） | ≤132 字符 |
+| `description.txt` | 详细描述 / Description（商店详情页） | ≤16384 字符 |
+| `whats-new.txt` | 版本更新说明 | ≤500 字符 |
+
+覆盖 9 种语言：`en / zh-CN / zh-TW / ja / de / es / id / hi / fr`。文案内容涵盖悬浮操作、批量提取、侧栏、常用工具、EXIF 隐私体检、57 个工具、站点适配、隐私说明与权限说明，各语言独立撰写，均通过字符数校验（用 Python `len()` 统计真实字符数，勿用 `wc -m`——后者在非 UTF-8 locale 下按字节计，中文/日文/印地文会虚高）。
 
 ## 重新截取扩展内截图
 

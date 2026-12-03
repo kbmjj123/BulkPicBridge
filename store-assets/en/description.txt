@@ -1,0 +1,28 @@
+Turn any image on the web into an editable asset — locally, in one click.
+
+BulkPic Bridge finds images on any webpage and sends them straight to BulkPicTools, where 57 image tools run entirely in your browser. No account, no uploads, no watermark.
+
+KEY FEATURES
+
+• Hover & go — Floating buttons appear on any image (200px+). Send it to your favorite tool, select it for batch processing, or open the full tool menu.
+• Batch extraction — Pull every image from a page in the popup, pick what you need, and process them all at once.
+• Side Panel — Review selected images and fire off tools without leaving your tab.
+• Favorite tools — Pin the tools you use most. Favorites sync instantly across popup, side panel and floating menu.
+• EXIF privacy check — Right-click any image to inspect embedded GPS, camera and timestamp data. Runs locally, nothing leaves your device.
+• 57 tools — Compress to an exact size (20KB–2MB), resize, crop, convert (WebP/JPG/PNG/AVIF/GIF), add watermarks, remove backgrounds, blur faces, and more.
+• Works everywhere — Dedicated adapters for Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT and Stability AI, plus a universal mode for all other sites.
+
+PRIVACY FIRST
+
+All image processing and EXIF inspection happen in your browser. Images are held in IndexedDB sessions with a 30-minute TTL and are transferred to bulkpictools.com only when you explicitly click send. Optional, cookieless Umami analytics is off by default.
+
+PERMISSIONS
+
+• contextMenus — right-click image actions
+• tabs — open the side panel and main site
+• sidePanel — batch processing panel
+• storage — remember your favorite tools
+• alarms — clean up expired sessions
+• <all_urls> — inject hover buttons and read images on any page
+
+Privacy policy: https://bulkpictools.com/privacy

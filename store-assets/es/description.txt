@@ -1,0 +1,28 @@
+Convierte cualquier imagen de la web en un recurso editable — localmente y con un clic.
+
+BulkPic Bridge detecta imágenes en cualquier página web y las envía directamente a BulkPicTools, donde 57 herramientas de imagen se ejecutan por completo en tu navegador. Sin registro, sin marca de agua, sin subir nada al servidor.
+
+FUNCIONES PRINCIPALES
+
+• Pasa el cursor y listo — Aparecen botones flotantes sobre cualquier imagen (200px+). Envíala a tu herramienta favorita, selecciónala para procesamiento por lotes o abre el menú completo.
+• Extracción por lotes — Extrae todas las imágenes de la página en el popup, elige las que necesitas y procésalas a la vez.
+• Panel lateral — Revisa las imágenes seleccionadas y ejecuta herramientas sin salir de la página.
+• Herramientas favoritas — Fija las herramientas más usadas. Los favoritos se sincronizan al instante entre popup, panel lateral y menú flotante.
+• Control de privacidad EXIF — Haz clic derecho sobre una imagen para inspeccionar datos GPS, cámara y fecha incrustados. Se procesa localmente; nada sale de tu dispositivo.
+• 57 herramientas — Compresión a tamaño exacto (20KB–2MB), cambio de tamaño, recorte, conversión de formato (WebP/JPG/PNG/AVIF/GIF), marcas de agua, eliminación de fondo, desenfoque de rostros y más.
+• Funciona en todas partes — Adaptadores dedicados para Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT y Stability AI, además de un modo universal para cualquier otro sitio.
+
+PRIVACIDAD PRIMERO
+
+Todo el procesamiento de imágenes y la inspección EXIF ocurren en tu navegador. Las imágenes se guardan en sesiones IndexedDB (caducan en 30 minutos) y solo se transfieren a bulkpictools.com cuando haces clic en enviar explícitamente. El análisis opcional de Umami (sin cookies) está desactivado por defecto.
+
+PERMISOS
+
+• contextMenus — acciones del menú contextual
+• tabs — abrir el panel lateral y el sitio principal
+• sidePanel — panel de procesamiento por lotes
+• storage — guardar herramientas favoritas
+• alarms — limpiar sesiones caducadas
+• <all_urls> — insertar botones y detectar imágenes en cualquier página
+
+Política de privacidad: https://bulkpictools.com/privacy

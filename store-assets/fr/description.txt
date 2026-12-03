@@ -1,0 +1,28 @@
+Transformez n'importe quelle image du web en un élément modifiable — localement, en un clic.
+
+BulkPic Bridge détecte les images sur n'importe quelle page web et les envoie directement vers BulkPicTools, où 57 outils d'image s'exécutent entièrement dans votre navigateur. Sans inscription, sans filigrane, sans envoi vers un serveur.
+
+FONCTIONNALITÉS PRINCIPALES
+
+• Survolez et c'est parti — Des boutons flottants apparaissent sur chaque image (200px+). Envoyez-la vers votre outil favori, sélectionnez-la pour un traitement par lots ou ouvrez le menu complet.
+• Extraction par lots — Extrayez toutes les images de la page dans le popup, choisissez celles dont vous avez besoin et traitez-les en une fois.
+• Panneau latéral — Consultez les images sélectionnées et lancez des outils sans quitter la page.
+• Outils favoris — Épinglez vos outils les plus utilisés. Les favoris se synchronisent instantanément entre le popup, le panneau latéral et le menu flottant.
+• Contrôle de confidentialité EXIF — Faites un clic droit sur une image pour inspecter les données GPS, l'appareil photo et les horodatages intégrés. Traitement local, aucune donnée ne quitte votre appareil.
+• 57 outils — Compression à une taille exacte (20 Ko–2 Mo), redimensionnement, recadrage, conversion de format (WebP/JPG/PNG/AVIF/GIF), filigranes, suppression de fond, floutage des visages, et plus encore.
+• Partout — Adaptateurs dédiés pour Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT et Stability AI, plus un mode universel pour tous les autres sites.
+
+LA CONFIDENTIALITÉ D'ABORD
+
+Tout le traitement d'image et l'inspection EXIF se déroulent dans votre navigateur. Les images sont conservées dans des sessions IndexedDB (30 minutes d'expiration) et ne sont transférées vers bulkpictools.com que lorsque vous cliquez explicitement sur envoyer. L'analytique Umami optionnelle (sans cookies) est désactivée par défaut.
+
+AUTORISATIONS
+
+• contextMenus — actions du menu contextuel
+• tabs — ouvrir le panneau latéral et le site principal
+• sidePanel — panneau de traitement par lots
+• storage — mémoriser vos outils favoris
+• alarms — nettoyer les sessions expirées
+• <all_urls> — injecter les boutons et détecter les images sur n'importe quelle page
+
+Politique de confidentialité : https://bulkpictools.com/privacy

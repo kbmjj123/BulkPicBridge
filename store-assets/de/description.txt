@@ -1,0 +1,28 @@
+Verwandle jedes Bild im Web — lokal und mit einem Klick — in ein bearbeitbares Asset.
+
+BulkPic Bridge erkennt Bilder auf beliebigen Webseiten und sendet sie direkt an BulkPicTools, wo 57 Bildwerkzeuge vollständig in deinem Browser laufen. Keine Anmeldung, kein Wasserzeichen, kein Upload auf einen Server.
+
+HAUPTFUNKTIONEN
+
+• Hover & go — Schwebende Schaltflächen erscheinen auf jedem Bild (ab 200px). Sende es an dein Favoriten-Werkzeug, wähle es für die Stapelverarbeitung aus oder öffne das vollständige Menü.
+• Stapel-Extraktion — Extrahiere alle Bilder einer Seite im Popup, wähle die gewünschten aus und verarbeite sie auf einmal.
+• Seitenbereich — Sieh dir ausgewählte Bilder an und starte Werkzeuge, ohne die Seite zu verlassen.
+• Favoriten-Werkzeuge — Hefte deine meistgenutzten Tools an. Favoriten synchronisieren sich sofort zwischen Popup, Seitenbereich und schwebendem Menü.
+• EXIF-Datenschutzcheck — Klicke mit der rechten Maustaste auf ein Bild, um eingebettete GPS-Daten, Kamerainfos und Zeitstempel zu prüfen. Läuft lokal, keine Daten verlassen dein Gerät.
+• 57 Werkzeuge — Komprimierung auf exakte Größe (20KB–2MB), Größenänderung, Zuschneiden, Formatkonvertierung (WebP/JPG/PNG/AVIF/GIF), Wasserzeichen, Hintergrundentfernung, Gesichtsunschärfe und mehr.
+• Überall einsetzbar — Spezielle Adapter für Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT und Stability AI, plus ein Universalmodus für alle anderen Seiten.
+
+DATENSCHUTZ ZUERST
+
+Alle Bildverarbeitung und EXIF-Prüfung erfolgen in deinem Browser. Bilder werden in IndexedDB-Sitzungen gespeichert (30 Minuten TTL) und nur dann an bulkpictools.com übertragen, wenn du ausdrücklich auf Senden klickst. Das optionale, cookiefreie Umami-Tracking ist standardmäßig deaktiviert.
+
+BERECHTIGUNGEN
+
+• contextMenus — Rechtsklick-Aktionen
+• tabs — Seitenbereich und Hauptseite öffnen
+• sidePanel — Stapelverarbeitungsbereich
+• storage — Favoriten-Werkzeuge speichern
+• alarms — Abgelaufene Sitzungen bereinigen
+• <all_urls> — Schaltflächen einblenden und Bilder auf beliebigen Seiten erkennen
+
+Datenschutzerklärung: https://bulkpictools.com/privacy

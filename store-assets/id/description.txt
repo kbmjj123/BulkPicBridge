@@ -1,0 +1,28 @@
+Ubah gambar apa pun di web menjadi aset yang siap diedit — lokal, hanya dengan satu klik.
+
+BulkPic Bridge mendeteksi gambar di halaman web mana pun dan mengirimkannya langsung ke BulkPicTools, tempat 57 alat pengolahan gambar berjalan sepenuhnya di browser Anda. Tanpa pendaftaran, tanpa tanda air, tanpa mengunggah ke server.
+
+FITUR UTAMA
+
+• Hover & go — Tombol mengambang muncul pada gambar apa pun (200px+). Kirim ke alat favorit, pilih untuk pemrosesan massal, atau buka menu lengkap.
+• Ekstrak massal — Ambil semua gambar di halaman melalui popup, pilih yang dibutuhkan, lalu proses semuanya sekaligus.
+• Panel samping — Lihat gambar yang dipilih dan jalankan alat tanpa meninggalkan halaman.
+• Alat favorit — Sematkan alat yang paling sering dipakai. Favorit tersinkronisasi secara instan antara popup, panel samping, dan menu mengambang.
+• Cek privasi EXIF — Klik kanan gambar untuk memeriksa data GPS, kamera, dan stempel waktu yang tertanam. Diproses lokal, tidak ada data yang keluar dari perangkat Anda.
+• 57 alat — Kompresi ke ukuran pasti (20KB–2MB), ubah ukuran, pangkas, konversi format (WebP/JPG/PNG/AVIF/GIF), tanda air, hapus latar, kabur wajah, dan masih banyak lagi.
+• Berfungsi di mana saja — Adapter khusus untuk Midjourney, Doubao, Bing, Leonardo.ai, ChatGPT, dan Stability AI, plus mode universal untuk situs lain.
+
+PRIVASI DIUTAMAKAN
+
+Semua pemrosesan gambar dan pemeriksaan EXIF terjadi di browser Anda. Gambar disimpan sementara di sesi IndexedDB (kedaluwarsa 30 menit) dan hanya ditransfer ke bulkpictools.com saat Anda secara eksplisit mengklik kirim. Analitik Umami opsional (tanpa cookie) dinonaktifkan secara default.
+
+IZIN
+
+• contextMenus — aksi menu klik kanan
+• tabs — membuka panel samping dan situs utama
+• sidePanel — panel pemrosesan massal
+• storage — menyimpan alat favorit
+• alarms — membersihkan sesi yang kedaluwarsa
+• <all_urls> — menyuntikkan tombol dan mendeteksi gambar di halaman mana pun
+
+Kebijakan privasi: https://bulkpictools.com/privacy
